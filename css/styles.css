@@ -260,18 +260,20 @@ img { max-width: 100%; display: block; }
 }
 @keyframes rise { to { opacity: 1; transform: none; } }
 
-/* Revelado al hacer scroll (más marcado y escalonado) */
-.reveal {
+/* Revelado al hacer scroll (más marcado y escalonado).
+   Solo se oculta si hay JavaScript (html.js): sin JS el contenido
+   se muestra estático y nunca queda invisible. */
+html.js .reveal {
   opacity: 0; transform: translateY(34px);
   transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
   transition-delay: var(--d, 0s);
 }
-.reveal.visible { opacity: 1; transform: none; }
+html.js .reveal.visible { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .anim-load { opacity: 1; transform: none; animation: none; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  html.js .reveal { opacity: 1; transform: none; transition: none; }
   .ticker-track { animation: none; }
   .btn:hover, .row-link:hover span, .nav-cta:hover { transform: none; }
 }

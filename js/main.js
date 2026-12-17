@@ -30,7 +30,7 @@ updateProgress();
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const reveals = document.querySelectorAll(".reveal");
 
-if (reduceMotion || !("IntersectionObserver" in window)) {
+if (reduceMotion) {
   reveals.forEach((el) => el.classList.add("visible"));
 } else {
   // Escalón: hermanos que entran juntos se revelan con leve retardo
@@ -43,18 +43,27 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     groups.set(parent, i + 1);
   });
 
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          io.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.1, rootMargin: "0px 0px -8% 0px" }
-  );
-  reveals.forEach((el) => io.observe(el));
+  // Barrido por scroll: cualquier elemento que haya entrado en pantalla
+  // (o quedado por encima tras un salto ancla / scroll rápido) se revela.
+  // Más robusto que IntersectionObserver solo: este no dispara cuando
+  // un elemento salta de "abajo" a "arriba" sin cambiar su intersección.
+  let ticking = false;
+  function sweep() {
+    ticking = false;
+    const limit = window.innerHeight * 0.92;
+    reveals.forEach((el) => {
+      if (!el.classList.contains("visible") &&
+          el.getBoundingClientRect().top < limit) {
+        el.classList.add("visible");
+      }
+    });
+  }
+  function requestSweep() {
+    if (!ticking) { ticking = true; requestAnimationFrame(sweep); }
+  }
+  window.addEventListener("scroll", requestSweep, { passive: true });
+  window.addEventListener("resize", requestSweep);
+  sweep();
 }
 
 // Año dinámico del footer

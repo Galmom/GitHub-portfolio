@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test de animaciones — Galmom</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f4f1ea; color: #17140f; margin: 0; padding: 2rem 1rem; }
+    .box { max-width: 640px; margin: 0 auto 2rem; border: 1px solid #17140f; padding: 1.2rem; background: #fff; }
+    h1 { font-size: 1.3rem; margin-top: 0; }
+    .track { position: relative; height: 60px; border: 1px dashed #999; margin: 1rem 0; overflow: hidden; }
+    .ball { position: absolute; top: 12px; left: 0; width: 36px; height: 36px; border-radius: 50%;
+            background: #e8490f; animation: mover 2s linear infinite; }
+    @keyframes mover { from { transform: translateX(0); } to { transform: translateX(calc(100vw)); } }
+    .pulse { width: 40px; height: 40px; border-radius: 50%; background: #17140f; animation: pulso 1s ease-in-out infinite; }
+    @keyframes pulso { 0%,100% { transform: scale(1); } 50% { transform: scale(1.5); } }
+    .reveal-test { opacity: 0; transform: translateY(30px); transition: all .6s ease; }
+    .reveal-test.visible { opacity: 1; transform: none; }
+    code { background: #eee; padding: .1rem .3rem; word-break: break-all; }
+    .status li { margin: .4rem 0; }
+    .ok { color: #0a7a2f; font-weight: 700; }
+    .bad { color: #c23a09; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Test de animaciones</h1>
+    <p>Si ves la bola naranja moverse de lado a lado y el círculo negro pulsar, las animaciones funcionan en tu dispositivo.</p>
+    <div class="track"><div class="ball"></div></div>
+    <div class="pulse"></div>
+  </div>
+
+  <div class="box">
+    <h1>Estado detectado</h1>
+    <ul class="status">
+      <li>¿Animaciones reducidas activas? <span id="rm">…</span></li>
+      <li>¿IntersectionObserver disponible? <span id="io">…</span></li>
+      <li>Navegador: <code id="ua"></code></li>
+    </ul>
+    <p>Enviale una captura de esta página (con la bola en movimiento o quieta) para diagnosticar.</p>
+  </div>
+
+  <div class="box reveal-test" id="revealBox">
+    <h1>Bloque de revelado</h1>
+    <p>Si este bloque apareció con un desvanecimiento hacia arriba, el revelado por scroll funciona.</p>
+  </div>
+
+  <div style="height: 60vh"></div>
+
+  <script>
+    var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var rmEl = document.getElementById('rm');
+    rmEl.textContent = rm ? 'SÍ — las animaciones se desactivan a propósito' : 'no';
+    rmEl.className = rm ? 'bad' : 'ok';
+
+    var ioOk = 'IntersectionObserver' in window;
+    var ioEl = document.getElementById('io');
+    ioEl.textContent = ioOk ? 'sí' : 'NO';
+    ioEl.className = ioOk ? 'ok' : 'bad';
+
+    document.getElementById('ua').textContent = navigator.userAgent;
+
+    if (ioOk && !rm) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      io.observe(document.getElementById('revealBox'));
+    } else {
+      document.getElementById('revealBox').classList.add('visible');
+    }
+  </script>
+</body>
+</html>
