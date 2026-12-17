@@ -310,3 +310,80 @@ html.js .reveal.visible { opacity: 1; transform: none; }
   .hero-disc { width: 180px; bottom: -3rem; right: -3rem; }
   .section { padding: 3.6rem 0; }
 }
+
+/* ============ Tarjetas de trabajos (sección Trabajos) ============ */
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.2rem;
+  margin-top: 3rem;
+}
+.work-card {
+  border: 1px solid rgba(242, 240, 234, .22);
+  background: rgba(242, 240, 234, .04);
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+.work-shot {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(242, 240, 234, .22);
+}
+.work-shot img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .5s cubic-bezier(.2, .7, .2, 1);
+}
+.work-card:hover .work-shot img { transform: scale(1.04); }
+.work-shot::after {
+  content: "Ver sitio ↗";
+  position: absolute; right: .8rem; bottom: .8rem;
+  font-family: var(--font-mono); font-size: .7rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .1em;
+  background: var(--accent); color: var(--paper);
+  padding: .4rem .8rem;
+  opacity: 0; transform: translateY(6px);
+  transition: opacity .25s ease, transform .25s ease;
+}
+.work-card:hover .work-shot::after { opacity: 1; transform: none; }
+.work-body { padding: 1.4rem 1.4rem 1.6rem; }
+.work-meta {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-family: var(--font-mono); font-size: .72rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .12em;
+  color: rgba(242, 240, 234, .55);
+  margin-bottom: .6rem;
+}
+.work-title {
+  font-size: 1.5rem; font-weight: 800; letter-spacing: -.01em;
+  color: var(--paper); margin-bottom: .5rem;
+}
+.work-desc { color: rgba(242, 240, 234, .7); font-size: .95rem; margin-bottom: 1rem; }
+.work-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.2rem; }
+.work-tags span {
+  font-family: var(--font-mono); font-size: .68rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .1em;
+  border: 1px solid rgba(242, 240, 234, .3);
+  padding: .25rem .6rem;
+  color: rgba(242, 240, 234, .75);
+}
+.work-link {
+  font-family: var(--font-mono); font-size: .78rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .1em;
+  color: var(--paper); text-decoration: none;
+  background: linear-gradient(var(--accent), var(--accent)) no-repeat 0 100% / 100% 2px;
+  padding-bottom: 3px;
+  align-self: flex-start;
+}
+.work-link:hover { color: var(--accent); }
+.work-more {
+  margin-top: 2.4rem;
+  font-family: var(--font-mono); font-size: .8rem;
+  text-transform: uppercase; letter-spacing: .1em;
+  color: rgba(242, 240, 234, .55);
+}
+.work-more .work-link { margin-left: .6rem; }
+@media (max-width: 860px) { .work-grid { grid-template-columns: 1fr; } }
