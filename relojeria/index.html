@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AURELE · El tiempo no se espera. Se porta.</title>
+<meta name="description" content="AURELE: alta relojería. Un calibre terminado a mano, tres materiales eternos y una precisión que se mide, no se presume.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aurele.example.com/">
+<meta name="theme-color" content="#0B0A08">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AURELE · El tiempo no se espera. Se porta.">
+<meta property="og:description" content="Alta relojería. Un calibre terminado a mano, tres materiales eternos y una precisión que se mide, no se presume.">
+<meta property="og:url" content="https://aurele.example.com/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AURELE",
+  "url": "https://aurele.example.com/",
+  "description": "Alta relojería. Calibre propio terminado a mano."
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B0A08'/><circle cx='16' cy='16' r='9' fill='none' stroke='%23C8A24B' stroke-width='1.5'/><line x1='16' y1='16' x2='16' y2='9' stroke='%23C8A24B' stroke-width='1.5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Archivo:wght@400;500&display=swap">
+<link rel="stylesheet" href="scrollcraft.css">
+<style>
+  :root {
+    --sc-canvas:     #0B0A08;
+    --sc-surface:    #141210;
+    --sc-ink:        #EDE8E0;
+    --sc-ink-soft:   #A39C90;
+    --sc-accent:     #C8A24B;
+    --sc-accent-ink: #0B0A08;
+    --sc-font-display: "Cormorant Garamond", Georgia, serif;
+    --sc-font-text:    "Archivo", system-ui, sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body { background: var(--sc-canvas); color: var(--sc-ink); }
+
+  /* ---- chrome mínima (filmic: wordmark + UN cta, nada más) ---- */
+  .site-bar {
+    position: fixed; inset: 0 0 auto 0; z-index: 40;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: clamp(0.9rem, 2.4vw, 1.4rem) clamp(1.2rem, 4vw, 2.6rem);
+    mix-blend-mode: difference;
+  }
+  .site-bar .mark {
+    font-family: var(--sc-font-display); font-weight: 600;
+    letter-spacing: 0.42em; font-size: 1rem; color: var(--sc-ink);
+    text-decoration: none; text-transform: uppercase;
+  }
+  .site-bar .nav-cta {
+    font-family: var(--sc-font-text); font-size: 0.78rem; font-weight: 500;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--sc-ink); text-decoration: none;
+    border: 1px solid color-mix(in srgb, var(--sc-ink) 45%, transparent);
+    padding: 0.55rem 1.1rem; border-radius: 999px;
+    transition: border-color 240ms ease, color 240ms ease;
+  }
+  .site-bar .nav-cta:hover { border-color: var(--sc-accent); color: var(--sc-accent); }
+
+  /* ---- Act 1 · hero ---- */
+  .hero-copy { max-width: 46rem; }
+  .hero-copy .sc-display { color: var(--sc-ink); }
+  .hero-copy .sc-display em { font-style: italic; color: var(--sc-accent); }
+  .hero-sub { margin-top: 1.1rem; color: var(--sc-ink-soft); }
+
+  /* segundero vivo — signature move */
+  .dial { width: clamp(4.6rem, 9vw, 6.4rem); height: auto; margin-top: 1.6rem; display: block; }
+  .dial .tick { stroke: color-mix(in srgb, var(--sc-ink) 55%, transparent); stroke-width: 1; }
+  .dial .ring { fill: none; stroke: color-mix(in srgb, var(--sc-accent) 70%, transparent); stroke-width: 1.2; }
+  .dial .hand-h, .dial .hand-m { stroke: var(--sc-ink); stroke-width: 2; stroke-linecap: round; }
+  .dial .hand-s { stroke: var(--sc-accent); stroke-width: 1.2; stroke-linecap: round; }
+  .dial .pin { fill: var(--sc-accent); }
+
+  /* scrim extra del hero: garantiza contraste sobre frames claros */
+  .scrim-hero { position: absolute; inset: 0; background: linear-gradient(to top, rgba(11,10,8,.92) 0%, rgba(11,10,8,.68) 42%, rgba(11,10,8,.3) 72%, rgba(11,10,8,.08) 100%); }
+
+  /* ---- Act 2 · ingeniería ---- */
+  .eng { overflow: hidden; }
+  .eng .bed { position: absolute; inset: -12% 0; }
+  .eng .bed img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.82) brightness(0.5); }
+  .eng .fig { position: absolute; right: clamp(1rem, 7vw, 8rem); bottom: 12vh; width: min(38vw, 30rem); }
+  .eng .fig img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid color-mix(in srgb, var(--sc-accent) 35%, transparent); }
+  .eng .lines { position: absolute; left: clamp(1.2rem, 6vw, 6rem); top: 16vh; max-width: 40rem;
+    padding: 1.8rem 2.2rem 1.8rem 0;
+    background: linear-gradient(100deg, rgba(11,10,8,.92) 55%, rgba(11,10,8,.6) 82%, rgba(11,10,8,0) 100%); }
+  .eng .lines p { font-family: var(--sc-font-display); font-weight: 500;
+    font-size: clamp(1.5rem, 3.4vw, 2.6rem); line-height: 1.24; margin: 0 0 1.2rem; color: var(--sc-ink); }
+  .eng .lines p strong { color: var(--sc-accent); font-weight: 600; }
+
+  /* ---- Act 3 · materiales (pan) ---- */
+  .rail { display: flex; align-items: center; gap: clamp(1.4rem, 3vw, 2.6rem);
+    height: 100%; padding-inline: clamp(1.2rem, 6vw, 6rem); width: max-content; }
+  .rail__lead { width: min(30rem, 72vw); flex: none; }
+  .rail__lead h2 { font-family: var(--sc-font-display); font-weight: 500;
+    font-size: clamp(2rem, 4.6vw, 3.6rem); line-height: 1.1; margin: 0 0 0.9rem; }
+  .rail__lead h2 em { font-style: italic; color: var(--sc-accent); }
+  .rail__lead p { color: var(--sc-ink-soft); }
+  .card { flex: none; width: clamp(16rem, 27vw, 24rem); }
+  .card figure { margin: 0; }
+  .card img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+  .card h3 { font-family: var(--sc-font-display); font-weight: 600; letter-spacing: 0.06em;
+    font-size: clamp(1.15rem, 1.9vw, 1.5rem); margin: 0.9rem 0 0.25rem; text-transform: uppercase; }
+  .card p { color: var(--sc-ink-soft); font-size: 0.92rem; margin: 0; }
+  .card--note { width: clamp(14rem, 22vw, 20rem); }
+  .card--note p { font-family: var(--sc-font-display); font-style: italic;
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem); line-height: 1.3; color: var(--sc-ink); }
+
+  /* asentamiento escalonado de la barra, desde --sc-p (solo sin reduced-motion) */
+  @media (prefers-reduced-motion: no-preference) {
+    .rail > * { --s: clamp(0, calc(var(--sc-p, 0) * 3.4 - var(--i, 1)), 1);
+      opacity: calc(0.55 + 0.45 * var(--s));
+      transform: translateY(calc((1 - var(--s)) * 16px)); }
+  }
+
+  /* ---- Act 4 · precisión ---- */
+  .prec { overflow: hidden; }
+  .prec .bed { position: absolute; inset: -10% 0; }
+  .prec .bed img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.4) saturate(0.7); }
+  .prec .specs { position: relative; height: 100%; display: grid; align-content: center;
+    padding-inline: clamp(1.2rem, 7vw, 7rem); max-width: 72rem; }
+  .prec .lede { font-family: var(--sc-font-display); font-weight: 500;
+    font-size: clamp(1.7rem, 3.8vw, 3rem); line-height: 1.18; margin: 0 0 clamp(1.6rem, 4vh, 2.8rem); max-width: 34rem; }
+  .prec .lede em { font-style: italic; color: var(--sc-accent); }
+  .spec { display: flex; align-items: baseline; gap: 1.1rem; margin: 0 0 clamp(0.9rem, 2.4vh, 1.5rem); }
+  .spec b { font-family: var(--sc-font-display); font-weight: 600; font-variant-numeric: tabular-nums;
+    font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: 1; color: var(--sc-ink); min-width: 5.2ch; }
+  .spec span { color: var(--sc-ink-soft); font-size: clamp(0.85rem, 1.4vw, 1rem);
+    letter-spacing: 0.14em; text-transform: uppercase; max-width: 16rem; line-height: 1.5; }
+
+  /* ---- Act 5 · transformación ---- */
+  .tr-copy { max-width: 40rem; }
+  .tr-copy h2 { color: var(--sc-ink); }
+  .tr-copy h2 em { font-style: italic; color: var(--sc-accent); }
+
+  /* ---- Act 6 · cierre ---- */
+  .close { overflow: hidden; }
+  .close .bed { position: absolute; inset: 0; }
+  .close .bed img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.42) saturate(0.85); }
+  .close__inner { position: relative; height: 100%; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; gap: 1.6rem; padding-inline: 1.4rem; }
+  .close__inner h2 { color: var(--sc-ink); max-width: 22ch; }
+  .close__inner h2 em { font-style: italic; color: var(--sc-accent); }
+  .cta { font-family: var(--sc-font-text); font-size: 0.85rem; font-weight: 500;
+    letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none;
+    color: var(--sc-accent-ink); background: var(--sc-accent);
+    padding: 0.95rem 2.2rem; border-radius: 999px; display: inline-block; }
+  .foot { position: absolute; inset: auto 0 0 0; display: flex; justify-content: space-between;
+    gap: 1rem; padding: 1.2rem clamp(1.2rem, 4vw, 2.6rem);
+    color: var(--sc-ink-soft); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<div class="sc-grain" aria-hidden="true"></div>
+
+<header class="site-bar">
+  <a class="mark" href="#top">Aurele</a>
+  <a class="nav-cta" href="#join">Descubrir</a>
+</header>
+
+<main id="top">
+
+  <!-- 1 · PRESENTACIÓN: scrub -->
+  <section data-sc-act="scrub" data-sc-span="2.6" data-sc-dwell="0.45" data-sc-drift="#0B0A08">
+    <div data-sc-stage>
+      <img class="sc-stage__poster" src="assets/hero-poster.webp" alt="" fetchpriority="high">
+      <video data-sc-scrub data-sc-src="assets/hero.mp4" data-sc-src-mobile="assets/hero-mobile.mp4" muted playsinline></video>
+      <div class="sc-scrim sc-scrim--lead" aria-hidden="true"></div>
+      <div class="scrim-hero" aria-hidden="true"></div>
+      <div class="sc-copy sc-copy--lead hero-copy" data-sc-cue="0 0.78 0">
+        <h1 class="sc-display sc-display--xl" data-sc-kinetic="lines">El tiempo no se espera. <em>Se porta.</em></h1>
+        <p class="sc-body hero-sub">Alta relojería. Un calibre terminado a mano y tres materiales que no envejecen: solo aprenden.</p>
+        <svg class="dial" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <circle class="ring" cx="60" cy="60" r="52"/>
+          <g class="ticks">
+            <line class="tick" x1="60" y1="8"  x2="60" y2="16"/>
+            <line class="tick" x1="112" y1="60" x2="104" y2="60"/>
+            <line class="tick" x1="60" y1="112" x2="60" y2="104"/>
+            <line class="tick" x1="8"  y1="60" x2="16" y2="60"/>
+          </g>
+          <line id="hand-h" class="hand-h" x1="60" y1="60" x2="60" y2="34"/>
+          <line id="hand-m" class="hand-m" x1="60" y1="60" x2="60" y2="22"/>
+          <g id="sec-hand"><line class="hand-s" x1="60" y1="66" x2="60" y2="16"/></g>
+          <circle class="pin" cx="60" cy="60" r="2.6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · INGENIERÍA: pin + parallax + reveal -->
+  <section data-sc-act="pin" data-sc-span="2.2" data-sc-drift="#141210">
+    <div data-sc-stage class="eng">
+      <div class="bed" data-sc-parallax="-0.8">
+        <img src="assets/eng-a.webp" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="lines">
+        <p data-sc-cue="0 0.4 0">El calibre <strong>AURELE 01</strong>.</p>
+        <p data-sc-cue="0.22 0.55">312 piezas. Un solo propósito: que el tiempo pase perfecto.</p>
+        <p data-sc-cue="0.35 1">Se termina a mano, bajo lupa, dos veces. Nada aquí se apura.</p>
+      </div>
+      <div data-sc-parallax="0.25">
+        <figure class="fig" data-sc-reveal="iris" data-sc-reveal-at="0.18 0.6">
+          <img src="assets/eng-b.webp" alt="Movimiento mecánico despiezado sobre banco de trabajo" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · MATERIALES: pan -->
+  <section data-sc-act="pan" data-sc-span="2.0" data-sc-drift="#0B0A08">
+    <div data-sc-stage>
+      <div class="rail" data-sc-pan="0.06">
+        <div class="rail__lead" data-sc-reveal="left" data-sc-reveal-at="0 0.3" style="--i:0">
+          <h2>Lo que <em>toca</em> la piel.</h2>
+          <p>Tres materiales. Ninguno se improvisa; los tres envejecen hacia adelante.</p>
+        </div>
+        <article class="card" style="--i:1">
+          <figure><img src="assets/mat-steel.webp" alt="Pulsera de acero pulido a mano" loading="lazy" decoding="async"></figure>
+          <h3>Acero 904L</h3>
+          <p>Marino, hospitalario, eterno.</p>
+        </article>
+        <article class="card" style="--i:2">
+          <figure><img src="assets/mat-glass.webp" alt="Cristal de zafiro sobre la esfera" loading="lazy" decoding="async"></figure>
+          <h3>Zafiro</h3>
+          <p>Invisible. Casi.</p>
+        </article>
+        <article class="card" style="--i:3">
+          <figure><img src="assets/mat-strap.webp" alt="Correa de piel cosida a mano" loading="lazy" decoding="async"></figure>
+          <h3>Piel</h3>
+          <p>Aprende con los años.</p>
+        </article>
+        <article class="card card--note" style="--i:4">
+          <p>«El lujo no brilla. Resiste.»</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · PRECISIÓN: pin + specs -->
+  <section data-sc-act="pin" data-sc-span="1.8" data-sc-drift="#100E0B">
+    <div data-sc-stage class="prec">
+      <div class="bed" data-sc-parallax="0.3">
+        <img src="assets/prec-dial.webp" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="specs">
+        <p class="lede" data-sc-cue="0.04 0.36">La precisión no se presume. <em>Se mide.</em></p>
+        <p class="spec" data-sc-cue="0.25 0.55"><b>28.800</b><span>alternaciones por hora. El latido del calibre.</span></p>
+        <p class="spec" data-sc-cue="0.32 0.65"><b>72 h</b><span>de reserva de marcha. El viernes te espera.</span></p>
+        <p class="spec" data-sc-cue="0.38 1"><b>±2 s</b><span>de desviación diaria. Certified chronometer.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · TRANSFORMACIÓN: scrub -->
+  <section data-sc-act="scrub" data-sc-span="2.4" data-sc-dwell="0.5" data-sc-drift="#0B0A08">
+    <div data-sc-stage>
+      <img class="sc-stage__poster" src="assets/tr-parts.webp" alt="" loading="lazy" decoding="async">
+      <video data-sc-scrub data-sc-src="assets/transform.mp4" data-sc-src-mobile="assets/transform-mobile.mp4" muted playsinline></video>
+      <div class="sc-scrim sc-scrim--trail" aria-hidden="true"></div>
+      <div class="sc-copy sc-copy--trail tr-copy" data-sc-cue="0.14 0.86">
+        <h2 class="sc-display sc-display--lg" data-sc-kinetic="lines">De piezas. <em>A calibre.</em></h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · CIERRE: pin + spotlight + magnet. Último elemento de la página. -->
+  <section id="join" data-sc-act="pin" data-sc-span="1.6" data-sc-drift="#0B0A08">
+    <div data-sc-stage class="close" data-sc-spotlight>
+      <div class="bed"><img src="assets/close.webp" alt="" loading="lazy" decoding="async"></div>
+      <div class="close__inner">
+        <h2 class="sc-display sc-display--lg" data-sc-cue="0.06" data-sc-kinetic="lines">Llevá el tiempo <em>puesto.</em></h2>
+        <a class="cta" href="#top" data-sc-magnet="0.26" data-sc-cue="0.06" data-sc-rise="0">Descubrir</a>
+      </div>
+      <footer class="foot">
+        <span>Aurele · Ginebra</span>
+        <span>Marca ficticia — pieza de portfolio</span>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+<script src="site.js"></script>
+</body>
+</html>
