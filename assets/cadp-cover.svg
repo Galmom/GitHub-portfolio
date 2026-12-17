@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="ui-monospace, 'Cascadia Code', monospace">
+  <rect width="640" height="360" fill="#0d1420"/>
+  <rect x="0" y="0" width="640" height="40" fill="#141c26"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="320" y="26" fill="#9db0c0" font-size="14" text-anchor="middle">CADP2021 — Practica 3</text>
+  <text x="32" y="86" fill="#58a6ff" font-size="18">program</text>
+  <text x="32" y="114" fill="#e6edf3" font-size="18">  <tspan fill="#9db0c0">listas, punteros, funciones...</tspan></text>
+  <text x="32" y="150" fill="#38d39f" font-size="18">begin</text>
+  <text x="32" y="186" fill="#e6edf3" font-size="18">  <tspan fill="#9db0c0">algoritmos y estructuras de datos</tspan></text>
+  <text x="32" y="222" fill="#e6edf3" font-size="18">  <tspan fill="#9db0c0">practicas 0 a 7 + adicionales</tspan></text>
+  <text x="32" y="258" fill="#38d39f" font-size="18">end.</text>
+  <text x="32" y="320" fill="#38d39f" font-size="16" font-weight="bold">Pascal · 2021</text>
+</svg>

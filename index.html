@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galmom — Programación y Desarrollo Web</title>
+  <meta name="description" content="Portfolio de Galmom: desarrollo de firmware para ESP32, herramientas en Python y Node.js, y algoritmos. Proyectos reales con código y demos.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span> Galmom</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#tecnologias">Tecnologías</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="hero-kicker">// Programación &amp; Desarrollo Web</p>
+          <h1>Hola, soy <span class="accent">Galmom</span>.<br>Construyo software que funciona de verdad.</h1>
+          <p class="hero-sub">Desarrollo firmware y dispositivos con <strong>ESP32-S3</strong>, herramientas y automatizaciones en <strong>Python</strong> y <strong>Node.js</strong>, y bases sólidas de algoritmos y estructuras de datos. Este portfolio reúne mis proyectos reales, con su código fuente disponible.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-ghost" href="https://github.com/Galmom" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-hidden="true">
+          <pre class="code-card"><code><span class="c-kw">const</span> <span class="c-var">perfil</span> = {
+  <span class="c-str">rol</span>: <span class="c-str">"Desarrollo de software"</span>,
+  <span class="c-str">focos</span>: [<span class="c-str">"firmware ESP32"</span>,
+          <span class="c-str">"Python &amp; Node.js"</span>,
+          <span class="c-str">"web"</span>],
+  <span class="c-str">estado</span>: <span class="c-str">"abierto a colaborar"</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERFIL -->
+    <section class="section" id="perfil">
+      <div class="container">
+        <h2 class="section-title reveal">Perfil profesional</h2>
+        <div class="perfil-grid">
+          <article class="card reveal">
+            <h3>Qué hago</h3>
+            <p>Trabajo en proyectos propios que combinan hardware y software: un asistente robótico con <strong>ESP32-S3</strong> (pantalla, cámara, audio y conexión a agentes de IA), servidores de herramientas en <strong>Python</strong> con integración a Telegram, y utilidades de desarrollo en <strong>Node.js</strong> y <strong>PowerShell</strong>.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Cómo trabajo</h3>
+            <p>Parto de problemas reales y los resuelvo de forma incremental: diagnóstico, prototipo y documentación. Mis repositorios incluyen registros técnicos, especificaciones y guías para que cualquier decisión esté justificada.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Base técnica</h3>
+            <p>Formación en algoritmos y estructuras de datos con Pascal (prácticas universitarias completas: condicionales, ciclos, funciones, listas y punteros), hoy aplicada a desarrollo multiplataforma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section class="section section-alt" id="tecnologias">
+      <div class="container">
+        <h2 class="section-title reveal">Tecnologías y herramientas</h2>
+        <p class="section-desc reveal">Tecnologías que uso realmente en mis repositorios.</p>
+        <ul class="tech-grid reveal" role="list">
+          <li class="tech"><span class="tech-icon" aria-hidden="true">⚙️</span><div><strong>ESP32-S3 / C++</strong><small>Firmware, pantalla ST7789, cámara</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🐍</span><div><strong>Python</strong><small>Servidores MCP, automatización</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🟨</span><div><strong>JavaScript / Node.js</strong><small>Herramientas de desarrollo, web</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🌐</span><div><strong>HTML / CSS</strong><small>Interfaces y sitios web</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🪟</span><div><strong>PowerShell</strong><small>Scripts de compilación y despliegue</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🧮</span><div><strong>Pascal</strong><small>Algoritmos y estructuras de datos</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🗧</span><div><strong>Git / GitHub</strong><small>Versionado y publicación</small></div></li>
+          <li class="tech"><span class="tech-icon" aria-hidden="true">🤖</span><div><strong>Telegram Bot API</strong><small>Integración de mensajería</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <h2 class="section-title reveal">Proyectos</h2>
+        <p class="section-desc reveal">Repositorios reales de mi cuenta. Cada tarjeta enlaza al código fuente.</p>
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="https://raw.githubusercontent.com/Galmom/NOA/main/EAF_EXTRAIDOS/neutral.gif" alt="Expresión facial animada de NOA en su pantalla" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>NOA — Asistente ESP32-S3</h3>
+              <p>Asistente robótico personal sobre <strong>ESP32-S3</strong> (placa WK-ESP32S3, firmware basado en Xiaozhi AI): pantalla ST7789 240×240 con expresiones animadas, cámara web, servidor de herramientas <strong>MCP en Python</strong> con integración a Telegram, interfaz de configuración web y herramientas de inspección en Node.js.</p>
+              <ul class="tags" role="list">
+                <li>C/C++ (ESP32)</li><li>Python</li><li>Node.js</li><li>PowerShell</li><li>HTML</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-small" href="https://github.com/Galmom/NOA" target="_blank" rel="noopener">Código fuente ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media project-media-graphic">
+              <img src="assets/cadp-cover.svg" alt="Ilustración del repositorio CADP2021: ejercicios de algoritmos en Pascal" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>CADP2021 — Algoritmos en Pascal</h3>
+              <p>Repositorio completo de prácticas universitarias de algoritmos y programación (2021): condicionales, ciclos, funciones y procedimientos, paso de parámetros, listas y estructuras. Organizado por práctica, con enunciados en PDF y soluciones en Pascal.</p>
+              <ul class="tags" role="list">
+                <li>Pascal</li><li>Algoritmos</li><li>Estructuras de datos</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-small" href="https://github.com/Galmom/CADP2021" target="_blank" rel="noopener">Código fuente ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-alt" id="contacto">
+      <div class="container contact-wrap">
+        <h2 class="section-title reveal">Contacto</h2>
+        <p class="section-desc reveal">¿Quieres colaborar o tienes un proyecto en mente? Escríbeme.</p>
+        <div class="contact-actions reveal">
+          <a class="btn btn-primary" href="mailto:gallardodamommio@gmail.com">✉️ Enviar email</a>
+          <a class="btn btn-ghost" href="https://github.com/Galmom" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Galmom — Portfolio.</p>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

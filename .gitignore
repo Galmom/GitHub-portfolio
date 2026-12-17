@@ -1,0 +1,14 @@
+# Nunca subir credenciales ni archivos sensibles
+.env
+.env.*
+*.pem
+*.key
+*_token*
+*credentials*
+secrets*
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
