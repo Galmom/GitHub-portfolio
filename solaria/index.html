@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solaria · Bienes Raíces — Propiedades en Buenos Aires</title>
+  <meta name="description" content="Solaria es una boutique inmobiliaria conceptual especializada en propiedades residenciales de Buenos Aires: compra, venta y alquiler con acompañamiento completo. Proyecto de portfolio.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23211d17'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%239a6a3d' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Solaria Bienes Raíces",
+    "description": "Inmobiliaria ficticia creada como proyecto conceptual de portfolio. Datos y fotografías con fines demostrativos.",
+    "areaServed": "Buenos Aires, Argentina",
+    "image": "assets/img/hero.jpg"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" id="inicio">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Solaria, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-name">Solaria</span>
+        <span class="brand-sub">Bienes Raíces</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+          <span class="visually-hidden">Abrir menú</span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#destacadas">Propiedades</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/img/hero.jpg" alt="Casa moderna de dos plantas al atardecer con grandes ventanales y jardín" width="1800" height="1200" fetchpriority="high" decoding="async">
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-kicker">Boutique inmobiliaria · Buenos Aires</p>
+        <h1 id="hero-title">Encontrá el lugar donde <br>empieza tu próxima historia.</h1>
+        <p class="hero-lead">Compra, venta y alquiler de propiedades residenciales con criterio editorial y acompañamiento completo, de la primera visita a la escritura.</p>
+      </div>
+      <form class="hero-search" id="hero-search" aria-label="Buscar propiedades">
+        <div class="field">
+          <label for="hs-operacion">Operación</label>
+          <select id="hs-operacion" name="operacion">
+            <option value="">Todas</option>
+            <option value="venta">Venta</option>
+            <option value="alquiler">Alquiler</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="hs-tipo">Tipo</label>
+          <select id="hs-tipo" name="tipo">
+            <option value="">Todos</option>
+            <option value="casa">Casa</option>
+            <option value="departamento">Departamento</option>
+            <option value="ph">PH</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="hs-ubicacion">Ubicación</label>
+          <select id="hs-ubicacion" name="ubicacion">
+            <option value="">Todas</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-solid">Buscar</button>
+      </form>
+    </section>
+
+    <!-- DESTACADAS -->
+    <section class="section section-featured" id="destacadas" aria-labelledby="destacadas-title">
+      <div class="section-head">
+        <p class="section-eyebrow">Selección de la semana</p>
+        <h2 id="destacadas-title">Propiedades destacadas</h2>
+        <p class="section-desc">Cuatro inmuebles que representan el estándar Solaria: ubicación, arquitectura y terminaciones verificadas una a una.</p>
+      </div>
+      <div class="featured-grid" id="featured-grid"></div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section section-catalog" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="section-head">
+        <p class="section-eyebrow">Explorar</p>
+        <h2 id="catalogo-title">Catálogo de propiedades</h2>
+      </div>
+      <form class="filters" id="filters" aria-label="Filtrar propiedades">
+        <div class="field">
+          <label for="f-operacion">Operación</label>
+          <select id="f-operacion" name="operacion">
+            <option value="">Todas</option>
+            <option value="venta">Venta</option>
+            <option value="alquiler">Alquiler</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-tipo">Tipo de propiedad</label>
+          <select id="f-tipo" name="tipo">
+            <option value="">Todos</option>
+            <option value="casa">Casa</option>
+            <option value="departamento">Departamento</option>
+            <option value="ph">PH</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-ubicacion">Ubicación</label>
+          <select id="f-ubicacion" name="ubicacion">
+            <option value="">Todas</option>
+          </select>
+        </div>
+        <button type="reset" class="btn btn-ghost" id="filters-reset">Limpiar filtros</button>
+      </form>
+      <p class="results-count" id="results-count" aria-live="polite"></p>
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <p>No hay propiedades que coincidan con esos filtros.</p>
+        <button type="button" class="btn btn-ghost" id="empty-reset">Quitar filtros</button>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="section section-about" id="nosotros" aria-labelledby="nosotros-title">
+      <div class="about-media">
+        <img src="assets/img/nosotros.jpg" alt="Living luminoso de un departamento con pisos de madera y ventanales al patio" width="1400" height="933" loading="lazy" decoding="async">
+      </div>
+      <div class="about-copy">
+        <p class="section-eyebrow">Nosotros</p>
+        <h2 id="nosotros-title">Una boutique con criterio propio</h2>
+        <p>Solaria nació en 2013 con una idea simple: representar menos propiedades y representelas mejor. Trabajamos con una cartera curada de Buenos Aires y acompañamos a cada cliente con el mismo rigor, sea una compra primera o una operación de gama alta.</p>
+        <p>Cada inmueble pasa por un proceso de verificación documental, fotográfico y técnico antes de entrar al catálogo. Si no lo publicaríamos nosotros mismos, no aparece en la lista.</p>
+        <ul class="services-list">
+          <li>
+            <h3>Compra y venta</h3>
+            <p>Evaluación, puesta en valor, gestión de consultas y cierre. Honorarios transparentes definidos antes de empezar.</p>
+          </li>
+          <li>
+            <h3>Alquileres</h3>
+            <p>Incluye gestión integral: selección de inquilinos, contratos y cobros, o administración trimestral para propietarios.</p>
+          </li>
+          <li>
+            <h3>Acompañamiento legal</h3>
+            <p>Escrituras, informe de dominio y coordinación con escribanos de confianza sin costo adicional.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="section-head">
+        <p class="section-eyebrow">Contacto</p>
+        <h2 id="contacto-title">Conversemos tu próxima propiedad</h2>
+        <p class="section-desc">Respondemos en menos de 24 horas hábiles. Este formulario es una demostración: los datos enviados no se almacenan.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="c-nombre">Nombre y apellido</label>
+            <input id="c-nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="c-interes">Me interesa</label>
+            <select id="c-interes" name="interes">
+              <option>Comprar una propiedad</option>
+              <option>Vender mi propiedad</option>
+              <option>Alquilar</option>
+              <option>Otro tema</option>
+            </select>
+          </div>
+          <div class="field field-wide">
+            <label for="c-mensaje">Mensaje</label>
+            <textarea id="c-mensaje" name="mensaje" rows="4" placeholder="Contanos qué buscás, zona y presupuesto."></textarea>
+          </div>
+          <div class="field-wide">
+            <button type="submit" class="btn btn-solid">Enviar consulta</button>
+            <p class="form-success" id="form-success" role="status" hidden>Gracias. Tu consulta fue registrada (demo: no se envió ningún dato).</p>
+          </div>
+        </form>
+        <aside class="contact-info" aria-label="Datos de contacto (demostrativos)">
+          <h3>Datos de contacto</h3>
+          <p class="demo-note">Proyecto conceptual — datos ficticios con fines demostrativos.</p>
+          <dl class="contact-list">
+            <div><dt>Dirección</dt><dd>Thames 1420, Palermo, CABA</dd></div>
+            <div><dt>Teléfono</dt><dd>+54 11 5555-0000</dd></div>
+            <div><dt>Email</dt><dd>hola@solaria.example</dd></div>
+            <div><dt>Horario</dt><dd>Lun a Vie, 9 a 18 h</dd></div>
+          </dl>
+          <a class="btn btn-whatsapp" href="https://wa.me/5491100000000?text=Hola%20Solaria%2C%20quiero%20consultar%20por%20una%20propiedad." target="_blank" rel="noopener">
+            Escribir por WhatsApp <span class="demo-chip">número de demo</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Solaria · Bienes Raíces</p>
+      <p class="footer-note">Proyecto conceptual de portfolio. Inmobiliaria ficticia: datos, precios y fotografías con fines demostrativos. Fotografías de Unsplash, licencia libre de uso.</p>
+      <p class="footer-year">© <span id="year">2026</span> Solaria (demo)</p>
+    </div>
+  </footer>
+
+  <script src="js/propiedades.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
