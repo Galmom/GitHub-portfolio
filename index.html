@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Galmom — Programación y Desarrollo Web</title>
-  <meta name="description" content="Portfolio de Galmom: desarrollo de firmware para ESP32, herramientas en Python y Node.js, y algoritmos. Proyectos reales con código y demos.">
+  <meta name="description" content="Portfolio de Galmom: desarrollo de firmware para ESP32, herramientas en Python y Node.js, y algoritmos. Proyectos reales con código fuente disponible.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
 
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Navegación principal">
-      <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span> Galmom</a>
+      <a class="brand" href="#inicio">Galmom<span class="brand-dot" aria-hidden="true">.</span></a>
       <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
         <span></span><span></span><span></span>
       </button>
@@ -25,126 +25,159 @@
         <li><a href="#perfil">Perfil</a></li>
         <li><a href="#tecnologias">Tecnologías</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
+      <p class="nav-meta" aria-hidden="true">Portfolio — 2026</p>
     </nav>
   </header>
 
   <main>
     <!-- HERO -->
     <section class="hero" id="inicio">
-      <div class="container hero-grid">
-        <div class="hero-text reveal">
-          <p class="hero-kicker">// Programación &amp; Desarrollo Web</p>
-          <h1>Hola, soy <span class="accent">Galmom</span>.<br>Construyo software que funciona de verdad.</h1>
-          <p class="hero-sub">Desarrollo firmware y dispositivos con <strong>ESP32-S3</strong>, herramientas y automatizaciones en <strong>Python</strong> y <strong>Node.js</strong>, y bases sólidas de algoritmos y estructuras de datos. Este portfolio reúne mis proyectos reales, con su código fuente disponible.</p>
+      <div class="container">
+        <p class="hero-meta reveal">
+          <span>Desarrollo web &amp; firmware</span>
+          <span class="hero-meta-sep" aria-hidden="true"></span>
+          <span>Código abierto en GitHub</span>
+        </p>
+        <h1 class="hero-title reveal">
+          <span class="line">Programo y diseño</span>
+          <span class="line"><em>interfaces</em> que</span>
+          <span class="line">funcionan de verdad.</span>
+        </h1>
+        <div class="hero-foot reveal">
+          <p class="hero-sub">Firmware y dispositivos con <strong>ESP32-S3</strong>, herramientas en <strong>Python</strong> y <strong>Node.js</strong>, y una base sólida de algoritmos y estructuras de datos. Proyectos reales, con el código fuente a la vista.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-            <a class="btn btn-ghost" href="https://github.com/Galmom" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-solid" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-line" href="https://github.com/Galmom" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </div>
-        <div class="hero-visual reveal" aria-hidden="true">
-          <pre class="code-card"><code><span class="c-kw">const</span> <span class="c-var">perfil</span> = {
-  <span class="c-str">rol</span>: <span class="c-str">"Desarrollo de software"</span>,
-  <span class="c-str">focos</span>: [<span class="c-str">"firmware ESP32"</span>,
-          <span class="c-str">"Python &amp; Node.js"</span>,
-          <span class="c-str">"web"</span>],
-  <span class="c-str">estado</span>: <span class="c-str">"abierto a colaborar"</span>
-};</code></pre>
-        </div>
       </div>
     </section>
 
-    <!-- PERFIL -->
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>ESP32-S3 ✦ Python ✦ Node.js ✦ HTML/CSS ✦ PowerShell ✦ Pascal ✦ Git ✦ Telegram Bot API ✦&nbsp;</span>
+        <span>ESP32-S3 ✦ Python ✦ Node.js ✦ HTML/CSS ✦ PowerShell ✦ Pascal ✦ Git ✦ Telegram Bot API ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- 01 PERFIL -->
     <section class="section" id="perfil">
       <div class="container">
-        <h2 class="section-title reveal">Perfil profesional</h2>
-        <div class="perfil-grid">
-          <article class="card reveal">
+        <header class="section-head reveal">
+          <span class="section-index">01</span>
+          <h2 class="section-title">Perfil</h2>
+        </header>
+        <div class="perfil-lede reveal">
+          <p class="lede">Convierto problemas reales en <em>software que se sostiene</em>: del silicio al navegador.</p>
+        </div>
+        <div class="perfil-rows">
+          <article class="row reveal">
+            <span class="row-index" aria-hidden="true">a.</span>
             <h3>Qué hago</h3>
-            <p>Trabajo en proyectos propios que combinan hardware y software: un asistente robótico con <strong>ESP32-S3</strong> (pantalla, cámara, audio y conexión a agentes de IA), servidores de herramientas en <strong>Python</strong> con integración a Telegram, y utilidades de desarrollo en <strong>Node.js</strong> y <strong>PowerShell</strong>.</p>
+            <p>Proyectos propios que combinan hardware y software: un asistente robótico con <strong>ESP32-S3</strong> (pantalla, cámara, audio e integración con agentes de IA), servidores de herramientas <strong>MCP en Python</strong> con Telegram, y utilidades de desarrollo en <strong>Node.js</strong> y <strong>PowerShell</strong>.</p>
           </article>
-          <article class="card reveal">
+          <article class="row reveal">
+            <span class="row-index" aria-hidden="true">b.</span>
             <h3>Cómo trabajo</h3>
-            <p>Parto de problemas reales y los resuelvo de forma incremental: diagnóstico, prototipo y documentación. Mis repositorios incluyen registros técnicos, especificaciones y guías para que cualquier decisión esté justificada.</p>
+            <p>Diagnóstico, prototipo y documentación, de a poco y sin humo. Mis repositorios incluyen registros técnicos, especificaciones y guías: cada decisión está justificada y se puede auditar.</p>
           </article>
-          <article class="card reveal">
+          <article class="row reveal">
+            <span class="row-index" aria-hidden="true">c.</span>
             <h3>Base técnica</h3>
-            <p>Formación en algoritmos y estructuras de datos con Pascal (prácticas universitarias completas: condicionales, ciclos, funciones, listas y punteros), hoy aplicada a desarrollo multiplataforma.</p>
+            <p>Formación en algoritmos y estructuras de datos con Pascal —prácticas universitarias completas: condicionales, ciclos, funciones, listas y punteros—, hoy aplicada a desarrollo multiplataforma.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- TECNOLOGÍAS -->
-    <section class="section section-alt" id="tecnologias">
+    <!-- 02 TECNOLOGÍAS -->
+    <section class="section section-line" id="tecnologias">
       <div class="container">
-        <h2 class="section-title reveal">Tecnologías y herramientas</h2>
-        <p class="section-desc reveal">Tecnologías que uso realmente en mis repositorios.</p>
-        <ul class="tech-grid reveal" role="list">
-          <li class="tech"><span class="tech-icon" aria-hidden="true">⚙️</span><div><strong>ESP32-S3 / C++</strong><small>Firmware, pantalla ST7789, cámara</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🐍</span><div><strong>Python</strong><small>Servidores MCP, automatización</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🟨</span><div><strong>JavaScript / Node.js</strong><small>Herramientas de desarrollo, web</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🌐</span><div><strong>HTML / CSS</strong><small>Interfaces y sitios web</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🪟</span><div><strong>PowerShell</strong><small>Scripts de compilación y despliegue</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🧮</span><div><strong>Pascal</strong><small>Algoritmos y estructuras de datos</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🗧</span><div><strong>Git / GitHub</strong><small>Versionado y publicación</small></div></li>
-          <li class="tech"><span class="tech-icon" aria-hidden="true">🤖</span><div><strong>Telegram Bot API</strong><small>Integración de mensajería</small></div></li>
+        <header class="section-head reveal">
+          <span class="section-index">02</span>
+          <h2 class="section-title">Tecnologías</h2>
+        </header>
+        <p class="section-desc reveal">Lo que uso realmente en mis repositorios, sin adornos.</p>
+        <ul class="tech-list reveal" role="list">
+          <li><span class="tech-name">ESP32-S3 · C++</span><span class="tech-note">Firmware, pantalla ST7789, cámara</span></li>
+          <li><span class="tech-name">Python</span><span class="tech-note">Servidores MCP, automatización</span></li>
+          <li><span class="tech-name">JavaScript · Node.js</span><span class="tech-note">Herramientas de desarrollo, web</span></li>
+          <li><span class="tech-name">HTML · CSS</span><span class="tech-note">Interfaces y sitios web</span></li>
+          <li><span class="tech-name">PowerShell</span><span class="tech-note">Scripts de compilación y despliegue</span></li>
+          <li><span class="tech-name">Pascal</span><span class="tech-note">Algoritmos y estructuras de datos</span></li>
+          <li><span class="tech-name">Git · GitHub</span><span class="tech-note">Versionado y publicación</span></li>
+          <li><span class="tech-name">Telegram Bot API</span><span class="tech-note">Integración de mensajería</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- PROYECTOS -->
-    <section class="section" id="proyectos">
+    <!-- 03 PROYECTOS -->
+    <section class="section section-dark" id="proyectos">
       <div class="container">
-        <h2 class="section-title reveal">Proyectos</h2>
-        <p class="section-desc reveal">Repositorios reales de mi cuenta. Cada tarjeta enlaza al código fuente.</p>
-        <div class="projects-grid">
+        <header class="section-head reveal">
+          <span class="section-index">03</span>
+          <h2 class="section-title">Proyectos</h2>
+        </header>
+        <p class="section-desc reveal">Repositorios reales de mi cuenta. Cada trabajo enlaza a su código fuente.</p>
 
-          <article class="project-card reveal">
-            <div class="project-media">
-              <img src="https://raw.githubusercontent.com/Galmom/NOA/main/EAF_EXTRAIDOS/neutral.gif" alt="Expresión facial animada de NOA en su pantalla" loading="lazy">
-            </div>
-            <div class="project-body">
-              <h3>NOA — Asistente ESP32-S3</h3>
+        <article class="project reveal">
+          <div class="project-head">
+            <span class="project-index" aria-hidden="true">P.01</span>
+            <h3 class="project-title">NOA — Asistente ESP32-S3</h3>
+            <span class="project-kind">Hardware + Firmware + Web</span>
+          </div>
+          <div class="project-grid">
+            <figure class="project-media">
+              <img src="https://raw.githubusercontent.com/Galmom/NOA/main/Gemini_Generated_Image_uflfq4uflfq4uflf.jpg" alt="Módulo de pantalla de NOA mostrando sus expresiones faciales durante una conversación" loading="lazy">
+              <figcaption>Expresiones de NOA en la pantalla ST7789 durante una conversación</figcaption>
+            </figure>
+            <div class="project-text">
               <p>Asistente robótico personal sobre <strong>ESP32-S3</strong> (placa WK-ESP32S3, firmware basado en Xiaozhi AI): pantalla ST7789 240×240 con expresiones animadas, cámara web, servidor de herramientas <strong>MCP en Python</strong> con integración a Telegram, interfaz de configuración web y herramientas de inspección en Node.js.</p>
               <ul class="tags" role="list">
                 <li>C/C++ (ESP32)</li><li>Python</li><li>Node.js</li><li>PowerShell</li><li>HTML</li>
               </ul>
-              <div class="project-links">
-                <a class="btn btn-small" href="https://github.com/Galmom/NOA" target="_blank" rel="noopener">Código fuente ↗</a>
-              </div>
+              <a class="project-link" href="https://github.com/Galmom/NOA" target="_blank" rel="noopener">Ver código fuente ↗</a>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="project-card reveal">
-            <div class="project-media project-media-graphic">
+        <article class="project reveal">
+          <div class="project-head">
+            <span class="project-index" aria-hidden="true">P.02</span>
+            <h3 class="project-title">CADP2021 — Algoritmos en Pascal</h3>
+            <span class="project-kind">Algoritmos + Estructuras</span>
+          </div>
+          <div class="project-grid project-grid-flip">
+            <figure class="project-media">
               <img src="assets/cadp-cover.svg" alt="Ilustración del repositorio CADP2021: ejercicios de algoritmos en Pascal" loading="lazy">
-            </div>
-            <div class="project-body">
-              <h3>CADP2021 — Algoritmos en Pascal</h3>
+              <figcaption>Prácticas organizadas por tema, con enunciados y soluciones</figcaption>
+            </figure>
+            <div class="project-text">
               <p>Repositorio completo de prácticas universitarias de algoritmos y programación (2021): condicionales, ciclos, funciones y procedimientos, paso de parámetros, listas y estructuras. Organizado por práctica, con enunciados en PDF y soluciones en Pascal.</p>
               <ul class="tags" role="list">
                 <li>Pascal</li><li>Algoritmos</li><li>Estructuras de datos</li>
               </ul>
-              <div class="project-links">
-                <a class="btn btn-small" href="https://github.com/Galmom/CADP2021" target="_blank" rel="noopener">Código fuente ↗</a>
-              </div>
+              <a class="project-link" href="https://github.com/Galmom/CADP2021" target="_blank" rel="noopener">Ver código fuente ↗</a>
             </div>
-          </article>
-
-        </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- CONTACTO -->
-    <section class="section section-alt" id="contacto">
-      <div class="container contact-wrap">
-        <h2 class="section-title reveal">Contacto</h2>
-        <p class="section-desc reveal">¿Quieres colaborar o tienes un proyecto en mente? Escríbeme.</p>
+    <!-- 04 CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">04</span>
+          <h2 class="section-title">Contacto</h2>
+        </header>
+        <p class="contact-lede reveal">¿Tenés un proyecto en mente?<br><em>Escribime.</em></p>
         <div class="contact-actions reveal">
-          <a class="btn btn-primary" href="mailto:gallardodamommio@gmail.com">✉️ Enviar email</a>
-          <a class="btn btn-ghost" href="https://github.com/Galmom" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="contact-mail" href="mailto:gallardodamommio@gmail.com">gallardodamommio@gmail.com</a>
+          <a class="btn btn-line" href="https://github.com/Galmom" target="_blank" rel="noopener">github.com/Galmom ↗</a>
         </div>
       </div>
     </section>
@@ -152,7 +185,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> Galmom — Portfolio.</p>
+      <p>© <span id="year"></span> Galmom — Portfolio</p>
+      <p class="footer-note">Hecho a mano con HTML, CSS y JavaScript</p>
       <a href="#top">Volver arriba ↑</a>
     </div>
   </footer>
