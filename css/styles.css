@@ -270,14 +270,6 @@ html.js .reveal {
 }
 html.js .reveal.visible { opacity: 1; transform: none; }
 
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .anim-load { opacity: 1; transform: none; animation: none; }
-  html.js .reveal { opacity: 1; transform: none; transition: none; }
-  .ticker-track { animation: none; }
-  .btn:hover, .row-link:hover span, .nav-cta:hover { transform: none; }
-}
-
 /* ============ Responsive ============ */
 @media (max-width: 960px) {
   .nav-cta { display: none; }

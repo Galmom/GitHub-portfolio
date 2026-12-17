@@ -26,13 +26,10 @@ function updateProgress() {
 window.addEventListener("scroll", updateProgress, { passive: true });
 updateProgress();
 
-// Animaciones de entrada (respetando prefers-reduced-motion)
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Animaciones de entrada
 const reveals = document.querySelectorAll(".reveal");
 
-if (reduceMotion) {
-  reveals.forEach((el) => el.classList.add("visible"));
-} else {
+{
   // Escalón: hermanos que entran juntos se revelan con leve retardo
   const groups = new Map();
   reveals.forEach((el) => {

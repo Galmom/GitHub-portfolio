@@ -12,7 +12,7 @@ Sitio estático (HTML + CSS + JavaScript) publicado con GitHub Pages.
 | --- | --- |
 | `index.html` | Página única: hero, servicios, trabajos y contacto |
 | `css/styles.css` | Estilos: identidad visual, animaciones de entrada y diseño responsive |
-| `js/main.js` | Navegación móvil, barra de progreso y animaciones al hacer scroll (respetan `prefers-reduced-motion`) |
+| `js/main.js` | Navegación móvil, barra de progreso y animaciones al hacer scroll |
 | `assets/` | Favicon e ilustraciones SVG |
 
 ## Sección Trabajos
