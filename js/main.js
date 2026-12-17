@@ -16,6 +16,16 @@ menu.addEventListener("click", (e) => {
   }
 });
 
+// Barra de progreso de scroll
+const bar = document.getElementById("progressBar");
+function updateProgress() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+  bar.style.width = pct + "%";
+}
+window.addEventListener("scroll", updateProgress, { passive: true });
+updateProgress();
+
 // Animaciones de entrada (respetando prefers-reduced-motion)
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const reveals = document.querySelectorAll(".reveal");
@@ -23,6 +33,16 @@ const reveals = document.querySelectorAll(".reveal");
 if (reduceMotion || !("IntersectionObserver" in window)) {
   reveals.forEach((el) => el.classList.add("visible"));
 } else {
+  // Escalón: hermanos que entran juntos se revelan con leve retardo
+  const groups = new Map();
+  reveals.forEach((el) => {
+    const parent = el.parentElement;
+    if (!groups.has(parent)) groups.set(parent, 0);
+    const i = groups.get(parent);
+    el.style.setProperty("--d", (i * 0.1).toFixed(2) + "s");
+    groups.set(parent, i + 1);
+  });
+
   const io = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -32,7 +52,7 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1, rootMargin: "0px 0px -8% 0px" }
   );
   reveals.forEach((el) => io.observe(el));
 }

@@ -1,6 +1,7 @@
 # GitHub-portfolio
 
-Portfolio personal de programación y desarrollo web de [Galmom](https://github.com/Galmom).
+Sitio comercial de [Galmom](https://github.com/Galmom): diseño y desarrollo de páginas web,
+landings y piezas de diseño gráfico para negocios y emprendedores.
 Sitio estático (HTML + CSS + JavaScript) publicado con GitHub Pages.
 
 🌐 **Sitio:** https://galmom.github.io/GitHub-portfolio/
@@ -9,15 +10,15 @@ Sitio estático (HTML + CSS + JavaScript) publicado con GitHub Pages.
 
 | Ruta | Descripción |
 | --- | --- |
-| `index.html` | Página única del portfolio (perfil, tecnologías, proyectos, contacto) |
-| `css/styles.css` | Estilos: identidad visual, jerarquía tipográfica y diseño responsive |
-| `js/main.js` | Navegación móvil y animaciones de entrada (respetan `prefers-reduced-motion`) |
+| `index.html` | Página única: hero, servicios, trabajos y contacto |
+| `css/styles.css` | Estilos: identidad visual, animaciones de entrada y diseño responsive |
+| `js/main.js` | Navegación móvil, barra de progreso y animaciones al hacer scroll (respetan `prefers-reduced-motion`) |
 | `assets/` | Favicon e ilustraciones SVG |
 
-## Proyectos destacados
+## Sección Trabajos
 
-- **[NOA](https://github.com/Galmom/NOA)** — Asistente robótico con ESP32-S3: pantalla ST7789, cámara, servidor MCP en Python con Telegram.
-- **[CADP2021](https://github.com/Galmom/CADP2021)** — Prácticas universitarias de algoritmos y estructuras de datos en Pascal.
+La galería de proyectos entregados se completa con trabajos reales
+(capturas, descripciones y enlaces). Los proyectos se irán sumando a `index.html`.
 
 ## Desarrollo local
 
@@ -30,5 +31,5 @@ python -m http.server 8080
 
 ## Publicación
 
-El sitio se publica automáticamente con **GitHub Pages** desde la rama `main` (carpite raíz).
+El sitio se publica automáticamente con **GitHub Pages** desde la rama `main` (carpeta raíz).
 Cada push a `main` actualiza el sitio.
