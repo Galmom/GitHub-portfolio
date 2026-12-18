@@ -122,17 +122,19 @@
   }
 
   /* reduced-motion: el motor devuelve el pan como scroll horizontal nativo
-     (piso de accesibilidad). Aquí re-armamos el rail como columna vertical:
-     todo el material queda en el flujo de la página, sin barra y sin nada
-     fuera de pantalla. El motor permite explícitamente re-lay-out del rail. */
+     (piso de accesibilidad, devices.md §pan). Seguimos el esquema del repo:
+     re-lay-out propio bajo prefers-reduced-motion — aquí el rail como grilla
+     auto-fit, como el build de referencia relaya sus fases: lead a ancho
+     completo, tarjetas y nota en una misma fila a desktop, apiladas en móvil.
+     Sin barra y sin nada fuera de pantalla. */
   @media (prefers-reduced-motion: reduce) {
     [data-sc-act="pan"] { height: auto !important; }
     [data-sc-act="pan"] .sc-stage,
     [data-sc-act="pan"] [data-sc-stage] { position: static; height: auto; overflow: visible; }
-    .rail { flex-direction: column; align-items: flex-start; width: auto; height: auto;
-      padding-block: var(--sc-section); }
-    .rail__lead { width: min(30rem, 86vw); }
-    .card, .card--note { width: min(22rem, 86vw); }
+    .rail { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+      align-items: start; width: auto; height: auto; padding-block: var(--sc-section); }
+    .rail__lead { grid-column: 1 / -1; width: auto; }
+    .card, .card--note { width: auto; }
   }
 
   /* ---- Act 4 · precisión ---- */
