@@ -1,3 +1,4 @@
 lab/
 node_modules/
-builds/assets/src/
+builds/
+assets/src/
