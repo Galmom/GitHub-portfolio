@@ -21,8 +21,8 @@
   <!-- Tipografías -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=1">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,460;0,6..72,480;0,6..72,500;0,6..72,550;1,6..72,400;1,6..72,460&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=2">
   <!-- Datos estructurados -->
   <script type="application/ld+json">
   {
@@ -50,13 +50,13 @@
 
   <header class="site-header" data-header>
     <div class="container header-inner">
-      <a class="wordmark" href="#irArriba">Olavarría<span aria-hidden="true"> · </span><small>Estudio Jurídico</small></a>
+      <a class="wordmark" href="#irArriba">Olavarría<small>Estudio Jurídico</small></a>
       <nav class="site-nav" aria-label="Secciones del sitio">
-        <a href="#estudio">El estudio</a>
+        <a href="#estudio">Estudio</a>
         <a href="#areas">Áreas</a>
         <a href="#equipo">Equipo</a>
         <a href="#metodo">Método</a>
-        <a class="nav-cta" href="#contacto">Consulta</a>
+        <a class="nav-cta" href="#contacto">Consulta →</a>
       </nav>
     </div>
   </header>
@@ -64,43 +64,48 @@
   <main id="contenido">
 
     <!-- HERO -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-main">
-          <p class="hero-kicker">Buenos Aires · Desde 2007</p>
-          <h1 class="hero-title" id="hero-title">
-            <span class="line"><span>Representamos</span></span>
-            <span class="line"><span>con precisión</span></span>
-            <span class="line"><span>lo que está <em>en juego.</em></span></span>
-          </h1>
+    <section class="hero en-oscuro" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero-meta">
+          <span>Buenos Aires</span>
+          <span>Estudio jurídico boutique</span>
+          <span>Desde 2007</span>
+        </p>
+
+        <h1 class="hero-title" id="hero-title">
+          <span class="line"><span>Representamos</span></span>
+          <span class="line"><span>con precisión</span></span>
+          <span class="line"><span>lo que está <em>en juego.</em></span></span>
+        </h1>
+
+        <div class="hero-bajo">
           <p class="hero-lede">Litigios, operaciones y consultas estratégicas para empresas y personas. Equipo reducido y senior: quien firma el presupuesto es quien lleva el caso.</p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#contacto">Agendar una consulta</a>
-            <a class="btn btn-ghost" href="#areas">Ver áreas de práctica</a>
+          <div class="hero-acciones">
+            <a class="link-arrow principal" href="#contacto">Agendar una consulta <span class="flecha" aria-hidden="true">→</span></a>
+            <a class="link-arrow" href="#areas">Ver áreas de práctica <span class="flecha" aria-hidden="true">→</span></a>
           </div>
         </div>
-        <aside class="hero-aside" aria-label="Datos del estudio">
-          <dl class="hero-facts">
-            <div><dt>Años de ejercicio</dt><dd>18</dd></div>
-            <div><dt>Expedientes llevados</dt><dd>+400</dd></div>
-            <div><dt>Áreas de práctica</dt><dd>06</dd></div>
-          </dl>
-          <p class="hero-note">Proyecto conceptual de portfolio. El estudio y sus datos son ficticios.</p>
-        </aside>
+
+        <dl class="hero-datos" aria-label="Datos del estudio">
+          <div><dt>Años de ejercicio</dt><dd>18</dd></div>
+          <div><dt>Expedientes llevados</dt><dd>+400</dd></div>
+          <div><dt>Áreas de práctica</dt><dd><b>06</b></dd></div>
+          <div class="hero-nota"><p>Proyecto conceptual de portfolio. El estudio y sus datos son ficticios.</p></div>
+        </dl>
       </div>
     </section>
 
     <!-- 01 EL ESTUDIO -->
     <section class="section" id="estudio" aria-labelledby="estudio-title">
-      <div class="container split">
-        <header class="section-head reveal">
-          <span class="section-index">01</span>
-          <h2 class="section-title" id="estudio-title">El estudio</h2>
+      <div class="container estudio-grid">
+        <header class="estudio-cab reveal">
+          <p class="sec-label"><span class="sec-num">01</span> El estudio</p>
+          <h2 class="visually-hidden" id="estudio-title">El estudio</h2>
         </header>
-        <div class="split-body reveal">
+        <div class="estudio-cuerpo reveal">
           <p class="lede">Olavarría es un estudio boutique fundado en 2007 en Buenos Aires. Trabajamos en casos donde la precisión importa: contratos, litigios, sucesiones y decisiones que definen trayectorias.</p>
           <p>Somos pocos y todos senior. No delegamos su caso en capas: la primera reunión, la estrategia y la audiencia las conduce el mismo abogado. Eso nos permite responder rápido, cotizar con criterio y rendir cuentas con claridad.</p>
-          <ul class="checklist">
+          <ul class="saldos">
             <li>Presupuesto fijo antes de empezar, sin sorpresas.</li>
             <li>Reporte de avance cada quince días, en lenguaje llano.</li>
             <li>Atención presencial en CABA y cobertura remota en todo el país.</li>
@@ -112,9 +117,9 @@
     <!-- 02 ÁREAS DE PRÁCTICA -->
     <section class="section section-alt" id="areas" aria-labelledby="areas-title">
       <div class="container">
-        <header class="section-head reveal">
-          <span class="section-index">02</span>
-          <h2 class="section-title" id="areas-title">Áreas de práctica</h2>
+        <header class="sec-head reveal">
+          <p class="sec-label"><span class="sec-num">02</span> Áreas de práctica</p>
+          <h2 class="visually-hidden" id="areas-title">Áreas de práctica</h2>
         </header>
         <div class="index-list reveal">
           <details class="index-item" open>
@@ -146,83 +151,100 @@
     </section>
 
     <!-- 03 EQUIPO -->
-    <section class="section" id="equipo" aria-labelledby="equipo-title">
+    <section class="section en-oscuro" id="equipo" aria-labelledby="equipo-title">
       <div class="container">
-        <header class="section-head reveal">
-          <span class="section-index">03</span>
-          <h2 class="section-title" id="equipo-title">Equipo</h2>
+        <header class="sec-head reveal">
+          <p class="sec-label"><span class="sec-num">03</span> Equipo</p>
+          <h2 class="visually-hidden" id="equipo-title">Equipo</h2>
         </header>
-        <ul class="team reveal">
+        <ul class="equipo-lista reveal">
           <li class="team-card">
             <span class="team-mono" aria-hidden="true">MO</span>
-            <h3>Mariel Olavarría</h3>
-            <p class="team-role">Socia fundadora · Litigios y arbitrajes</p>
+            <div>
+              <h3>Mariel Olavarría</h3>
+              <p class="team-role">Socia fundadora · Litigios y arbitrajes</p>
+            </div>
             <p class="team-mat">Abogada (UBA), matrícula CACP 89.412. Más de 200 expedientes judiciales y arbitrajes conducidos.</p>
           </li>
           <li class="team-card">
             <span class="team-mono" aria-hidden="true">JS</span>
-            <h3>Julián Sandoval</h3>
-            <p class="team-role">Socio · Societario y operaciones</p>
-            <p class="team-mat">Abogado (UBA), matrícula CACP 96.207. Especialista en acuerdos de socios y M&A de pymes.</p>
+            <div>
+              <h3>Julián Sandoval</h3>
+              <p class="team-role">Socio · Societario y operaciones</p>
+            </div>
+            <p class="team-mat">Abogado (UBA), matrícula CACP 96.207. Especialista en acuerdos de socios y M&amp;A de pymes.</p>
           </li>
           <li class="team-card">
             <span class="team-mono" aria-hidden="true">CF</span>
-            <h3>Camila Ferreyra</h3>
-            <p class="team-role">Asociada senior · Familia y sucesiones</p>
+            <div>
+              <h3>Camila Ferreyra</h3>
+              <p class="team-role">Asociada senior · Familia y sucesiones</p>
+            </div>
             <p class="team-mat">Abogada (UCES), matrícula CACP 118.530. Mediadora matriculada; enfoca cada caso primero en el acuerdo.</p>
           </li>
         </ul>
       </div>
-    </section>
+</section>
 
     <!-- 04 MÉTODO -->
-    <section class="section section-dark" id="metodo" aria-labelledby="metodo-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="section-index">04</span>
-          <h2 class="section-title" id="metodo-title">Método de trabajo</h2>
+    <section class="section" id="metodo" aria-labelledby="metodo-title">
+      <div class="container metodo-grid">
+        <header class="metodo-cab reveal">
+          <p class="sec-label"><span class="sec-num">04</span> Método</p>
+          <div class="metodo-intro">
+            <h2 class="visually-hidden" id="metodo-title">Método de trabajo</h2>
+            <p>Un mismo abogado, de la primera reunión al cierre. Cuatro pasos, sin capas.</p>
+          </div>
         </header>
-        <ol class="steps reveal">
+        <ol class="pasos reveal">
           <li class="step">
-            <span class="step-num">01</span>
-            <h3>Primera reunión</h3>
-            <p>Diagnóstico del caso sin cargo. Escuchamos, ordenamos los hechos y le decimos con franqueza si conviene litigar, negociar o ni eso.</p>
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Primera reunión</h3>
+              <p>Diagnóstico del caso sin cargo. Escuchamos, ordenamos los hechos y le decimos con franqueza si conviene litigar, negociar o ni eso.</p>
+            </div>
           </li>
           <li class="step">
-            <span class="step-num">02</span>
-            <h3>Estrategia y presupuesto</h3>
-            <p>Plan por escrito con objetivos, plazos y honorario fijo. Lo cotizado es lo facturado; cualquier cambio se consigna antes, no después.</p>
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Estrategia y presupuesto</h3>
+              <p>Plan por escrito con objetivos, plazos y honorario fijo. Lo cotizado es lo facturado; cualquier cambio se consigna antes, no después.</p>
+            </div>
           </li>
           <li class="step">
-            <span class="step-num">03</span>
-            <h3>Ejecución con reporte</h3>
-            <p>Cada quince días recibe un reporte breve: qué se hizo, qué avanza y qué sigue. Sin tecnicismos innecesarios.</p>
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Ejecución con reporte</h3>
+              <p>Cada quince días recibe un reporte breve: qué se hizo, qué avanza y qué sigue. Sin tecnicismos innecesarios.</p>
+            </div>
           </li>
           <li class="step">
-            <span class="step-num">04</span>
-            <h3>Cierre ordenado</h3>
-            <p>Al terminar, entrega de documentación, cierre de expedientes y archivo ordenado. Queda todo disponible por si el caso vuelve.</p>
+            <span class="step-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Cierre ordenado</h3>
+              <p>Al terminar, entrega de documentación, cierre de expedientes y archivo ordenado. Queda todo disponible por si el caso vuelve.</p>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 05 CONTACTO -->
-    <section class="section" id="contacto" aria-labelledby="contacto-title">
-      <div class="container split">
-        <header class="section-head reveal">
-          <span class="section-index">05</span>
-          <h2 class="section-title" id="contacto-title">Consulta inicial</h2>
-        </header>
-        <div class="split-body reveal">
-          <p class="lede">La primera reunión es sin cargo y compromiso. Traiga la documentación que tenga; del resto nos encargamos nosotros.</p>
-          <ul class="contact-list">
+    <!-- 05 CONSULTA -->
+    <section class="en-oscuro" id="contacto" aria-labelledby="contacto-title">
+      <div class="container consulta-inner">
+        <p class="sec-label reveal"><span class="sec-num">05</span> Consulta inicial</p>
+        <h2 class="consulta-afirmacion reveal" id="contacto-title">El primer paso es una conversación <em>sin cargo.</em></h2>
+        <div class="consulta-grid reveal">
+          <div>
+            <a class="consulta-mail" href="mailto:consultas@olavarria.example.ar?subject=Consulta%20inicial">consultas@olavarria.example.ar</a>
+            <p class="consulta-nota">Traiga la documentación que tenga; del resto nos encargamos nosotros.</p>
+          </div>
+          <ul class="contacto-datos">
             <li><span>Escritorio</span> Av. Santa Fe 1142, Piso 8 · CABA</li>
             <li><span>Teléfono</span> <a href="tel:+541155550142">+54 11 5555-0142</a></li>
             <li><span>Email</span> <a href="mailto:consultas@olavarria.example.ar">consultas@olavarria.example.ar</a></li>
             <li><span>Horario</span> Lunes a viernes, 9 a 18 h</li>
           </ul>
-          <a class="btn btn-solid" href="mailto:consultas@olavarria.example.ar?subject=Consulta%20inicial">Escribir al estudio</a>
         </div>
       </div>
     </section>
@@ -236,6 +258,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=1"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>
