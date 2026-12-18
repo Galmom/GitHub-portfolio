@@ -35,3 +35,22 @@
   tick();
   setInterval(tick, 125);
 })();
+
+/* Acto 3 (rail de materiales): el wipe de la primera leyenda (reveal 0->0.16)
+   corre con el rail quieto. El motor sigue escribiendo su transform inline;
+   la compensación vive en el CSS (propiedad `translate` de .rail) y usa
+   --rail-travel = (rail.scrollWidth - innerWidth) * (1 + data-sc-pan),
+   medido aquí y recalculado en resize. */
+(function () {
+  "use strict";
+  var rail = document.querySelector(".rail");
+  if (!rail) return;
+  function measure() {
+    var extra = parseFloat(rail.getAttribute("data-sc-pan")) || 0;
+    var travel = (rail.scrollWidth - window.innerWidth) * (1 + extra);
+    if (travel < 0) travel = 0;
+    rail.style.setProperty("--rail-travel", travel.toFixed(2) + "px");
+  }
+  measure();
+  window.addEventListener("resize", measure);
+})();

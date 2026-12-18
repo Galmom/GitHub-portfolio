@@ -107,10 +107,11 @@
   .eng { overflow: hidden; }
   .eng .bed { position: absolute; inset: -12% 0; }
   .eng .bed img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.82) brightness(0.5); }
-  .eng .fig { position: absolute; right: clamp(1rem, 7vw, 8rem); bottom: 12vh; width: min(38vw, 30rem); }
+  .eng .fig-wrap { position: absolute; inset: 0; pointer-events: none; }
+  .eng .fig { position: absolute; margin: 0; right: clamp(1rem, 7vw, 8rem); bottom: 12vh; width: min(38vw, 30rem); }
   .eng .fig img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid color-mix(in srgb, var(--sc-accent) 35%, transparent); }
   .eng .lines { position: absolute; left: clamp(1.2rem, 6vw, 6rem); top: 16vh; max-width: 40rem;
-    padding: 1.8rem 2.2rem 1.8rem 0;
+    padding: 1.8rem 2.2rem;
     background: linear-gradient(100deg, rgba(11,10,8,.92) 55%, rgba(11,10,8,.6) 82%, rgba(11,10,8,0) 100%); }
   .eng .lines p { font-family: var(--sc-font-display); font-weight: 500;
     font-size: clamp(1.5rem, 3.4vw, 2.6rem); line-height: 1.24; margin: 0 0 1.2rem; color: var(--sc-ink); }
@@ -119,6 +120,11 @@
   /* ---- Act 3 · materiales (pan) ---- */
   .rail { display: flex; align-items: center; gap: clamp(1.6rem, 3.4vw, 3.6rem);
     height: 100%; padding-inline: clamp(1.2rem, 6vw, 6rem); width: max-content; }
+  /* El wipe de la primera leyenda (reveal 0 -> 0.16) corre con el rail quieto:
+     la propiedad `translate` se compone con el transform inline del motor sin
+     pisarlo. --rail-travel lo mide site.js = (scrollWidth - innerWidth)*(1+pan).
+     Total = -travel*(p - clamp(0,(p-0.16)/0.84,1)): 0 en p<=0.16, -travel en p=1. */
+  .rail { translate: calc(var(--rail-travel, 0px) * (var(--sc-p, 0) - clamp(0, (var(--sc-p, 0) - 0.16) / 0.84, 1))) 0; }
   /* spacer de cola: el contenido del rail es ~2500px fijo (todos los clamp topan);
      en viewports >= ~2500px entraba completo y el motor no tenia overflow que panear
      (over = scrollWidth - vw <= 0 -> transform nunca se escribia). El spacer garantiza
@@ -238,7 +244,7 @@
         <p data-sc-cue="0.22 0.55">312 piezas. Un solo propósito: que el tiempo pase perfecto.</p>
         <p data-sc-cue="0.35 1">Se termina a mano, bajo lupa, dos veces. Nada aquí se apura.</p>
       </div>
-      <div data-sc-parallax="0.25">
+      <div class="fig-wrap" data-sc-parallax="0.25">
         <figure class="fig" data-sc-reveal="iris" data-sc-reveal-at="0.18 0.6">
           <img src="assets/eng-b.webp" alt="Movimiento mecánico despiezado sobre banco de trabajo" loading="lazy" decoding="async">
         </figure>
@@ -250,7 +256,7 @@
   <section data-sc-act="pan" data-sc-span="2.0" data-sc-drift="#0B0A08">
     <div data-sc-stage>
       <div class="rail" data-sc-pan="0.3">
-        <div class="rail__lead" data-sc-reveal="left" data-sc-reveal-at="0 0.3" style="--i:0">
+        <div class="rail__lead" data-sc-reveal="left" data-sc-reveal-at="0 0.16" style="--i:0">
           <h2>Lo que <em>toca</em> la piel.</h2>
           <p>Tres materiales. Ninguno se improvisa; los tres envejecen hacia adelante.</p>
         </div>
