@@ -101,10 +101,10 @@
     height: 100%; padding-inline: clamp(1.2rem, 6vw, 6rem); width: max-content; }
   .rail__lead { width: min(30rem, 72vw); flex: none; }
   .rail__lead h2 { font-family: var(--sc-font-display); font-weight: 500;
-    font-size: clamp(2rem, 4.6vw, 3.6rem); line-height: 1.1; margin: 0 0 0.9rem; }
+    font-size: clamp(1.7rem, 3.6vw, 2.9rem); line-height: 1.1; margin: 0 0 0.9rem; }
   .rail__lead h2 em { font-style: italic; color: var(--sc-accent); }
   .rail__lead p { color: var(--sc-ink-soft); }
-  .card { flex: none; width: clamp(16rem, 27vw, 24rem); }
+  .card { flex: none; width: clamp(14rem, 22vw, 19rem); }
   .card figure { margin: 0; }
   .card img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
   .card h3 { font-family: var(--sc-font-display); font-weight: 600; letter-spacing: 0.06em;
@@ -119,6 +119,20 @@
     .rail > * { --s: clamp(0, calc(var(--sc-p, 0) * 3.4 - var(--i, 1)), 1);
       opacity: calc(0.55 + 0.45 * var(--s));
       transform: translateY(calc((1 - var(--s)) * 16px)); }
+  }
+
+  /* reduced-motion: el motor devuelve el pan como scroll horizontal nativo
+     (piso de accesibilidad). Aquí re-armamos el rail como columna vertical:
+     todo el material queda en el flujo de la página, sin barra y sin nada
+     fuera de pantalla. El motor permite explícitamente re-lay-out del rail. */
+  @media (prefers-reduced-motion: reduce) {
+    [data-sc-act="pan"] { height: auto !important; }
+    [data-sc-act="pan"] .sc-stage,
+    [data-sc-act="pan"] [data-sc-stage] { position: static; height: auto; overflow: visible; }
+    .rail { flex-direction: column; align-items: flex-start; width: auto; height: auto;
+      padding-block: var(--sc-section); }
+    .rail__lead { width: min(30rem, 86vw); }
+    .card, .card--note { width: min(22rem, 86vw); }
   }
 
   /* ---- Act 4 · precisión ---- */
