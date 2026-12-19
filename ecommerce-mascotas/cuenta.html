@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi cuenta — Fernwild</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2324483D%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Georgia,serif%22 font-size=%2236%22 fill=%22%23F4F0E6%22 text-anchor=%22middle%22%3EF%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Cuenta demo Fernwild: acceso simulado, direcciones y pedidos de ejemplo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Fernwild<small>Contemporary Pet Lifestyle</small></a>
+      <nav class="site-nav" data-nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Tienda</a>
+        <a href="catalogo.html?categoria=gatos">Gatos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-link" href="cuenta.html" aria-current="page" aria-label="Mi cuenta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </a>
+        <a class="icon-link" href="carrito.html" aria-label="Carrito de la compra">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6h15l-2 9H9L6 3H3"/><circle cx="10" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </a>
+        <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <!-- Sin sesión: auth -->
+      <div class="auth-wrap" data-auth>
+        <div class="card-box">
+          <div class="tabs" role="tablist" aria-label="Acceso">
+            <button type="button" role="tab" data-tab="login" class="is-active" aria-selected="true">Entrar</button>
+            <button type="button" role="tab" data-tab="register" aria-selected="false">Crear cuenta</button>
+            <button type="button" role="tab" data-tab="recover" aria-selected="false">Recuperar</button>
+          </div>
+
+          <form data-pane="login" novalidate>
+            <div class="field">
+              <label for="lg-email">Correo</label>
+              <input id="lg-email" type="email" autocomplete="email" required>
+              <p class="error" data-error="lg-email"></p>
+            </div>
+            <div class="field">
+              <label for="lg-pass">Contraseña</label>
+              <input id="lg-pass" type="password" autocomplete="current-password" required>
+              <p class="error" data-error="lg-pass"></p>
+            </div>
+            <button class="btn btn--forest btn--block" type="submit">Entrar</button>
+            <p class="demo-note">Cuenta demo: <strong>demo@fernwild.test</strong> · <strong>fernwild24</strong></p>
+          </form>
+
+          <form data-pane="register" hidden novalidate>
+            <div class="field">
+              <label for="rg-name">Nombre y apellidos</label>
+              <input id="rg-name" type="text" autocomplete="name" required>
+              <p class="error" data-error="rg-name"></p>
+            </div>
+            <div class="field">
+              <label for="rg-email">Correo</label>
+              <input id="rg-email" type="email" autocomplete="email" required>
+              <p class="error" data-error="rg-email"></p>
+            </div>
+            <div class="field">
+              <label for="rg-pass">Contraseña (mín. 6 caracteres)</label>
+              <input id="rg-pass" type="password" autocomplete="new-password" required>
+              <p class="error" data-error="rg-pass"></p>
+            </div>
+            <button class="btn btn--forest btn--block" type="submit">Crear cuenta</button>
+          </form>
+
+          <form data-pane="recover" hidden novalidate>
+            <div class="field">
+              <label for="rc-email">Correo de la cuenta</label>
+              <input id="rc-email" type="email" autocomplete="email" required>
+              <p class="error" data-error="rc-email"></p>
+            </div>
+            <button class="btn btn--forest btn--block" type="submit">Enviar enlace (simulado)</button>
+            <p class="demo-note">Demo: siempre responde OK, no se envía ningún correo real.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Con sesión -->
+      <div data-account hidden>
+        <div class="account-head">
+          <h1>Hola, <span data-user-name></span></h1>
+          <button class="btn btn--ghost" data-logout>Cerrar sesión</button>
+        </div>
+
+        <section aria-label="Direcciones">
+          <h2 style="font-family:var(--font-display);color:var(--forest);margin-bottom:0.8rem">Direcciones</h2>
+          <div data-addresses></div>
+          <form data-add-address class="card-box" style="margin-top:1rem" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="ad-label">Etiqueta</label>
+                <input id="ad-label" type="text" placeholder="Casa, Oficina…" required>
+              </div>
+              <div class="field">
+                <label for="ad-street">Dirección</label>
+                <input id="ad-street" type="text" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="ad-city">Ciudad</label>
+                <input id="ad-city" type="text" required>
+              </div>
+              <div class="field">
+                <label for="ad-zip">C. P.</label>
+                <input id="ad-zip" type="text" inputmode="numeric" maxlength="5" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="ad-phone">Teléfono</label>
+              <input id="ad-phone" type="tel" required>
+            </div>
+            <button class="btn btn--forest" type="submit">Añadir dirección</button>
+          </form>
+        </section>
+
+        <section aria-label="Pedidos" style="margin-top:2.5rem">
+          <h2 style="font-family:var(--font-display);color:var(--forest);margin-bottom:0.8rem">Pedidos</h2>
+          <div data-orders></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="f-brand">Fernwild</p>
+        <p>Contemporary pet lifestyle desde Madrid. Tienda ficticia creada como pieza de portfolio: no hay backend ni ventas reales.</p>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Correo electrónico</label>
+          <input id="nl-email" type="email" placeholder="tu@correo.com" required>
+          <button class="btn btn--primary" type="submit">Suscribirme</button>
+        </form>
+      </div>
+      <nav aria-label="Tienda">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="catalogo.html?categoria=alimentos">Alimentos</a></li>
+          <li><a href="catalogo.html?categoria=juguetes">Juguetes</a></li>
+          <li><a href="catalogo.html?categoria=accesorios">Accesorios</a></li>
+          <li><a href="catalogo.html?categoria=gatos">Productos para gatos</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda">
+        <h3>Ayuda</h3>
+        <ul>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="cuenta.html">Mi cuenta</a></li>
+          <li><a href="carrito.html">Carrito</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Paleta</h3>
+        <div class="palette">
+          <div class="swatch"><i style="background:#24483D"></i>Bosque<br>#24483D</div>
+          <div class="swatch"><i style="background:#F4F0E6"></i>Crema<br>#F4F0E6</div>
+          <div class="swatch"><i style="background:#D17B5B"></i>Terracota<br>#D17B5B</div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Fernwild · Proyecto ficticio sin fines comerciales</span>
+      <span>Hecho con HTML, CSS y JavaScript sin dependencias</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/account.js"></script>
+</body>
+</html>

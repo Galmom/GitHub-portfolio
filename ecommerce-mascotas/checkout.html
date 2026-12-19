@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — Fernwild</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2324483D%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Georgia,serif%22 font-size=%2236%22 fill=%22%23F4F0E6%22 text-anchor=%22middle%22%3EF%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Checkout simulado Fernwild: contacto, envío, método de envío, pago simulado y confirmación.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Fernwild<small>Contemporary Pet Lifestyle</small></a>
+      <nav class="site-nav" data-nav aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Tienda</a>
+        <a href="catalogo.html?categoria=gatos">Gatos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-link" href="cuenta.html" aria-label="Mi cuenta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+        </a>
+        <a class="icon-link" href="carrito.html" aria-label="Carrito de la compra">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6h15l-2 9H9L6 3H3"/><circle cx="10" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </a>
+        <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-head">
+      <p class="eyebrow">Pedido simulado</p>
+      <h1>Checkout</h1>
+    </div>
+
+    <div class="container checkout-layout" data-checkout hidden>
+      <div>
+        <ol class="steps" data-steps>
+          <li data-step-label="0" class="is-active">1. Contacto</li>
+          <li data-step-label="1">2. Envío</li>
+          <li data-step-label="2">3. Método</li>
+          <li data-step-label="3">4. Pago</li>
+          <li data-step-label="4">5. Revisión</li>
+        </ol>
+
+        <!-- Paso 1: contacto -->
+        <form class="step-panel" data-panel="0" novalidate>
+          <h2>Tus datos de contacto</h2>
+          <div class="field">
+            <label for="co-name">Nombre y apellidos</label>
+            <input id="co-name" name="name" type="text" autocomplete="name" required>
+            <p class="error" data-error="name"></p>
+          </div>
+          <div class="field">
+            <label for="co-email">Correo electrónico</label>
+            <input id="co-email" name="email" type="email" autocomplete="email" required>
+            <p class="error" data-error="email"></p>
+          </div>
+          <p class="hint">Demo: no se envía ningún correo real. Si ya tienes cuenta, tus datos se rellenan solos.</p>
+          <div class="step-nav">
+            <a class="btn btn--ghost" href="carrito.html">Volver al carrito</a>
+            <button class="btn btn--primary" type="submit">Continuar</button>
+          </div>
+        </form>
+
+        <!-- Paso 2: envío -->
+        <form class="step-panel" data-panel="1" hidden novalidate>
+          <h2>Dirección de envío</h2>
+          <div class="field">
+            <label for="co-street">Dirección</label>
+            <input id="co-street" name="street" type="text" autocomplete="street-address" required>
+            <p class="error" data-error="street"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="co-city">Ciudad</label>
+              <input id="co-city" name="city" type="text" required>
+              <p class="error" data-error="city"></p>
+            </div>
+            <div class="field">
+              <label for="co-zip">Código postal</label>
+              <input id="co-zip" name="zip" type="text" inputmode="numeric" maxlength="5" required>
+              <p class="error" data-error="zip"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="co-phone">Teléfono</label>
+            <input id="co-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+            <p class="error" data-error="phone"></p>
+          </div>
+          <div class="step-nav">
+            <button class="btn btn--ghost" type="button" data-back> Atrás</button>
+            <button class="btn btn--primary" type="submit">Continuar</button>
+          </div>
+        </form>
+
+        <!-- Paso 3: método de envío -->
+        <form class="step-panel" data-panel="2" hidden novalidate>
+          <h2>Método de envío</h2>
+          <div class="radio-cards" data-methods aria-label="Métodos de envío disponibles">Cargando métodos…</div>
+          <p class="hint">El envío estándar es gratis a partir de 60 €.</p>
+          <div class="step-nav">
+            <button class="btn btn--ghost" type="button" data-back>← Atrás</button>
+            <button class="btn btn--primary" type="submit">Continuar</button>
+          </div>
+        </form>
+
+        <!-- Paso 4: pago -->
+        <form class="step-panel" data-panel="3" hidden novalidate>
+          <h2>Datos de pago (simulados)</h2>
+          <div class="field">
+            <label for="co-card">Número de tarjeta</label>
+            <input id="co-card" name="card" type="text" inputmode="numeric" autocomplete="off" placeholder="4242 4242 4242 4242" required>
+            <p class="error" data-error="card"></p>
+          </div>
+          <div class="field">
+            <label for="co-cardname">Titular de la tarjeta</label>
+            <input id="co-cardname" name="cardname" type="text" autocomplete="off" required>
+            <p class="error" data-error="cardname"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="co-expiry">Caducidad (MM/AA)</label>
+              <input id="co-expiry" name="expiry" type="text" inputmode="numeric" autocomplete="off" placeholder="12/28" maxlength="5" required>
+              <p class="error" data-error="expiry"></p>
+            </div>
+            <div class="field">
+              <label for="co-cvc">CVC</label>
+              <input id="co-cvc" name="cvc" type="text" inputmode="numeric" autocomplete="off" maxlength="4" required>
+              <p class="error" data-error="cvc"></p>
+            </div>
+          </div>
+          <p class="hint">No se procesa ningún pago real. Prueba con 4242 4242 4242 4242 y cualquier fecha futura.</p>
+          <div class="step-nav">
+            <button class="btn btn--ghost" type="button" data-back>← Atrás</button>
+            <button class="btn btn--primary" type="submit">Continuar</button>
+          </div>
+        </form>
+
+        <!-- Paso 5: revisión -->
+        <section class="step-panel" data-panel="4" hidden>
+          <h2>Revisa tu pedido</h2>
+          <div data-review></div>
+          <div class="step-nav">
+            <button class="btn btn--ghost" type="button" data-back>← Atrás</button>
+            <button class="btn btn--primary" type="button" data-confirm>Pagar y confirmar</button>
+          </div>
+        </section>
+
+        <!-- Paso final: confirmación -->
+        <section class="step-panel" data-panel="done" hidden>
+          <div class="done-panel">
+            <div class="check" aria-hidden="true">✓</div>
+            <h2>Pedido confirmado</h2>
+            <p>Tu pedido <strong data-order-id></strong> está confirmado. Es una simulación: no se ha cobrado nada.</p>
+            <p style="margin:1rem 0"><a class="btn btn--forest" href="cuenta.html">Ver mis pedidos</a> <a class="btn btn--ghost" href="catalogo.html">Seguir comprando</a></p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="summary" aria-label="Resumen del pedido">
+        <h2>Tu pedido</h2>
+        <div data-sum-lines></div>
+        <div class="row"><span>Subtotal</span><span data-sum-subtotal>0,00 €</span></div>
+        <div class="row"><span>Envío</span><span data-sum-shipping>—</span></div>
+        <div class="row total"><span>Total</span><span data-sum-total>0,00 €</span></div>
+      </aside>
+    </div>
+
+    <div class="container" data-empty hidden>
+      <div class="empty-state">
+        <h2>No hay nada que tramitar</h2>
+        <p>Tu carrito está vacío, añade productos antes de continuar.</p>
+        <p><a class="btn btn--forest" href="catalogo.html">Ir al catálogo</a></p>
+      </div>
+    </div>
+
+    <div class="container" data-loading hidden>
+      <div class="spinner" role="status" aria-label="Procesando pago"></div>
+      <p style="text-align:center;margin-top:1rem">Autorizando pago simulado…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="f-brand">Fernwild</p>
+        <p>Contemporary pet lifestyle desde Madrid. Tienda ficticia creada como pieza de portfolio: no hay backend ni ventas reales.</p>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Correo electrónico</label>
+          <input id="nl-email" type="email" placeholder="tu@correo.com" required>
+          <button class="btn btn--primary" type="submit">Suscribirme</button>
+        </form>
+      </div>
+      <nav aria-label="Tienda">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="catalogo.html?categoria=alimentos">Alimentos</a></li>
+          <li><a href="catalogo.html?categoria=juguetes">Juguetes</a></li>
+          <li><a href="catalogo.html?categoria=accesorios">Accesorios</a></li>
+          <li><a href="catalogo.html?categoria=gatos">Productos para gatos</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda">
+        <h3>Ayuda</h3>
+        <ul>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="cuenta.html">Mi cuenta</a></li>
+          <li><a href="carrito.html">Carrito</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Paleta</h3>
+        <div class="palette">
+          <div class="swatch"><i style="background:#24483D"></i>Bosque<br>#24483D</div>
+          <div class="swatch"><i style="background:#F4F0E6"></i>Crema<br>#F4F0E6</div>
+          <div class="swatch"><i style="background:#D17B5B"></i>Terracota<br>#D17B5B</div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Fernwild · Proyecto ficticio sin fines comerciales</span>
+      <span>Hecho con HTML, CSS y JavaScript sin dependencias</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/pages/checkout.js"></script>
+</body>
+</html>
