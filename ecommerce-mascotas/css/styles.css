@@ -191,7 +191,7 @@ a { color: inherit; }
 .editorial-text .btn--ghost { border-color: var(--cream); color: var(--cream); }
 .editorial-text .btn--ghost:hover { background: var(--cream); color: var(--forest); }
 .editorial-media { margin: 0; }
-.editorial-media img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-lift); }
+.editorial-media img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-lift); }
 
 /* ---------- Categorías ---------- */
 .cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
