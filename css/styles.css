@@ -264,20 +264,21 @@ img { max-width: 100%; display: block; }
 .footer-inner a { color: var(--ink); text-decoration: none; }
 .footer-inner a:hover { color: var(--accent); }
 
-/* Shot tipográfico: aplicaciones propias sin captura publicada */
+/* Captura de aplicación propia (formato 2:1) */
 .work-shot-app {
-  aspect-ratio: 16 / 10;
-  display: flex; align-items: center; justify-content: center;
+  position: relative;
+  overflow: hidden;
   border-bottom: 1px solid rgba(242, 240, 234, .22);
-  background: linear-gradient(rgba(242, 240, 234, .05), rgba(242, 240, 234, .02));
 }
-.work-shot-app span {
-  font-family: var(--font-mono); font-size: .72rem; font-weight: 500;
-  text-transform: uppercase; letter-spacing: .18em;
-  color: rgba(242, 240, 234, .5);
-  border: 1px dashed rgba(242, 240, 234, .3);
-  padding: .55rem 1.1rem;
+.work-shot-app img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .5s cubic-bezier(.2, .7, .2, 1);
 }
+.work-card:hover .work-shot-app img { transform: scale(1.04); }
 
 /* ============ Animaciones ============ */
 /* Entrada del hero al cargar (escalonada por --d) */
