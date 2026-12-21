@@ -33,13 +33,18 @@ La galería combina trabajos reales y proyectos conceptuales:
 - **Fernwild** — e-commerce de mascotas publicado como demo.
 - **PC Monitor** — aplicación propia: teléfonos reutilizados como paneles de
   monitoreo de la PC (uso de disco, temperaturas y métricas del sistema).
+  Repositorio: [Galmom/PC-Monitor](https://github.com/Galmom/PC-Monitor) ·
+  [Releases](https://github.com/Galmom/PC-Monitor/releases)
 - **Reloj con VU Meter** — aplicación propia: reloj de escritorio de temática
   evangélica con visualizador de audio estilo Winamp que reacciona a la salida
-  de audio seleccionada.
+  de audio seleccionada. Repositorio:
+  [Galmom/Evas-Time-VU](https://github.com/Galmom/Evas-Time-VU) ·
+  [Releases](https://github.com/Galmom/Evas-Time-VU/releases)
 
 Las aplicaciones son software de escritorio propio, no páginas web: se muestran
-en la galería con etiqueta «Desarrollo propio», sin captura ni enlace hasta
-tener publicación verifiable.
+en la galería con etiqueta «Desarrollo propio». El código fuente y las licencias
+están en los repositorios indicados; los instaladores se distribuyen por sus
+Releases (el historial de git no incluye binarios).
 
 ## Tecnología
 

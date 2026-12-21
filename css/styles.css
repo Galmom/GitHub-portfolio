@@ -405,6 +405,7 @@ html.js .reveal.visible { opacity: 1; transform: none; }
   align-self: flex-start;
 }
 .work-link:hover { color: var(--accent); }
+.work-links { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-top: .2rem; }
 .work-more {
   margin-top: 2.4rem;
   font-family: var(--font-mono); font-size: .8rem;
