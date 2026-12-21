@@ -1,24 +1,50 @@
-# GitHub-portfolio
+# Galmom · Portfolio
 
-Sitio comercial de [Galmom](https://github.com/Galmom): diseño y desarrollo de páginas web,
-landings y piezas de diseño gráfico para negocios y emprendedores.
-Sitio estático (HTML + CSS + JavaScript) publicado con GitHub Pages.
+Sitio comercial de [Galmom](https://github.com/Galmom): diseño y desarrollo de
+**experiencias digitales** en tres áreas — sitios web, e-commerce y
+aplicaciones/software. Sitio estático (HTML + CSS + JavaScript) publicado con
+GitHub Pages.
 
 🌐 **Sitio:** https://galmom.github.io/GitHub-portfolio/
+
+## Áreas
+
+- **Diseño y desarrollo web** — landings y sitios para negocios.
+- **E-commerce y experiencias digitales** — tiendas online con catálogo y carrito.
+- **Aplicaciones y software** — herramientas de escritorio y software a medida.
 
 ## Contenido
 
 | Ruta | Descripción |
 | --- | --- |
 | `index.html` | Página única: hero, servicios, trabajos y contacto |
-| `css/styles.css` | Estilos: identidad visual, animaciones de entrada y diseño responsive |
+| `css/styles.css` | Identidad visual, animaciones de entrada y diseño responsive |
 | `js/main.js` | Navegación móvil, barra de progreso y animaciones al hacer scroll |
-| `assets/` | Favicon e ilustraciones SVG |
+| `assets/` | Favicon, imagen OG y capturas de los trabajos |
+| `solaria/`, `relojeria/`, `law-firm/`, `ecommerce-mascotas/` | Proyectos publicados como demos dentro del sitio |
 
-## Sección Trabajos
+## Trabajos
 
-La galería de proyectos entregados se completa con trabajos reales
-(capturas, descripciones y enlaces). Los proyectos se irán sumando a `index.html`.
+La galería combina trabajos reales y proyectos conceptuales:
+
+- **Teamwork Logística** — landing publicada en twlogistica.com.ar.
+- **Solaria · Bienes Raíces** — landing conceptual de inmobiliaria.
+- **AURELE · Alta relojería** — landing conceptual de marca ficticia.
+- **Fernwild** — e-commerce de mascotas publicado como demo.
+- **PC Monitor** — aplicación propia: teléfonos reutilizados como paneles de
+  monitoreo de la PC (uso de disco, temperaturas y métricas del sistema).
+- **Reloj con VU Meter** — aplicación propia: reloj de escritorio de temática
+  evangélica con visualizador de audio estilo Winamp que reacciona a la salida
+  de audio seleccionada.
+
+Las aplicaciones son software de escritorio propio, no páginas web: se muestran
+en la galería con etiqueta «Desarrollo propio», sin captura ni enlace hasta
+tener publicación verifiable.
+
+## Tecnología
+
+Sitio: HTML, CSS y JavaScript vanilla, sin frameworks ni build.
+Tipografías Archivo + JetBrains Mono. Animaciones de entrada al hacer scroll.
 
 ## Desarrollo local
 
@@ -31,5 +57,5 @@ python -m http.server 8080
 
 ## Publicación
 
-El sitio se publica automáticamente con **GitHub Pages** desde la rama `main` (carpeta raíz).
-Cada push a `main` actualiza el sitio.
+El sitio se publica automáticamente con **GitHub Pages** desde la rama `main`
+(carpeta raíz). Cada push a `main` actualiza el sitio.
