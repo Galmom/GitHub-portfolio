@@ -21,7 +21,7 @@ GitHub Pages.
 | `css/styles.css` | Identidad visual, animaciones de entrada y diseño responsive |
 | `js/main.js` | Navegación móvil, barra de progreso y animaciones al hacer scroll |
 | `assets/` | Favicon, imagen OG y capturas de los trabajos |
-| `solaria/`, `relojeria/`, `law-firm/`, `ecommerce-mascotas/` | Proyectos publicados como demos dentro del sitio |
+| `solaria/`, `relojeria/`, `law-firm/`, `ecommerce-mascotas/`, `proyecto-estudio-arquitectura/` | Proyectos publicados como demos dentro del sitio |
 
 ## Trabajos
 
@@ -38,6 +38,8 @@ conceptuales:
 - **Olavarría · Estudio Jurídico** — landing conceptual para estudio jurídico,
   publicada como demo dentro del sitio.
 - **Fernwild** — e-commerce de mascotas publicado como demo.
+- **Umbral · Estudio de arquitectura** — sitio conceptual de estudio de
+  arquitectura, publicado como demo dentro del sitio.
 
 ### Software y aplicaciones
 

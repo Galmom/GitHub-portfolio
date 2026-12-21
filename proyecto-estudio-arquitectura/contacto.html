@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto , UMBRAL</title>
+<meta name="description" content="Escribí al estudio UMBRAL para consultar por un proyecto.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" data-solid="false">
+  <a class="wordmark" href="index.html">umbral</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">menú</button>
+  <nav class="nav" id="nav" data-open="false">
+    <a href="proyectos.html">proyectos</a>
+    <a href="estudio.html">estudio</a>
+    <a href="contacto.html" aria-current="page">contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section class="section" style="padding-top: var(--space-5);">
+    <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--space-4); align-items: start;">
+      <div>
+        <h1 class="reveal" data-delay="1" style="margin-top: var(--space-1);">Contanos<br>qué querés construir</h1>
+        <p class="prose reveal" data-delay="2" style="margin-top: var(--space-2);">Respondemos en 48 horas laborables. Si preferís escribir, hola@umbral.arq también alcanza.</p>
+        <div class="row-media reveal" data-delay="3" style="margin-top: var(--space-3);">
+          <img src="img/contacto.webp" alt="Ventana del estudio con luz de la tarde" loading="lazy">
+        </div>
+      </div>
+
+      <form class="form reveal" data-delay="1" action="#" method="post" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="tipo">Tipo de proyecto</label>
+          <select id="tipo" name="tipo">
+            <option value="vivienda">Vivienda</option>
+            <option value="equipamiento">Equipamiento</option>
+            <option value="rehabilitacion">Rehabilitación</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-solid" type="submit">enviar consulta</button>
+        <p class="label form-note" style="margin-top: var(--space-1);" role="status">formulario de demostración: no envía datos</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="wordmark">umbral</p>
+        <p class="label" style="margin-top: var(--space-1);">estudio de arquitectura</p>
+      </div>
+      <nav class="nav" style="flex-direction: column; gap: var(--space-1); position: static; background: none; padding: 0; border: 0; transform: none;" aria-label="pie de página">
+        <a href="proyectos.html">proyectos</a>
+        <a href="estudio.html">estudio</a>
+        <a href="contacto.html">contacto</a>
+      </nav>
+      <div>
+        <p class="label">contacto</p>
+        <p><a href="mailto:hola@umbral.arq">hola@umbral.arq</a></p>
+      </div>
+    </div>
+    <p class="footer-bottom">Sitio de demostración. Imágenes de archivo.</p>
+  </div>
+</footer>
+
+<script src="js/main.js?v=2"></script>
+</body>
+</html>
