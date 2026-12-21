@@ -406,6 +406,21 @@ html.js .reveal.visible { opacity: 1; transform: none; }
 }
 .work-link:hover { color: var(--accent); }
 .work-links { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-top: .2rem; }
+/* Subtítulos de categoría dentro de Trabajos */
+.work-group + .work-group { margin-top: 4rem; }
+.work-group-head {
+  border-top: 1px solid rgba(242, 240, 234, .35);
+  padding-top: 1.1rem; margin-bottom: 2.2rem; max-width: 62ch;
+}
+.work-group-index {
+  display: block; font-family: var(--font-mono); font-size: .8rem; font-weight: 700;
+  color: var(--accent); letter-spacing: .16em; margin-bottom: .55rem;
+}
+.work-group-title {
+  font-weight: 800; text-transform: uppercase; letter-spacing: -.01em;
+  font-size: clamp(1.3rem, 2.6vw, 1.85rem); line-height: 1.05; margin-bottom: .5rem;
+}
+.work-group-desc { color: rgba(242, 240, 234, .65); max-width: 58ch; }
 .work-more {
   margin-top: 2.4rem;
   font-family: var(--font-mono); font-size: .8rem;

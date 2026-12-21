@@ -25,12 +25,24 @@ GitHub Pages.
 
 ## Trabajos
 
-La galería combina trabajos reales y proyectos conceptuales:
+La galería se organiza en dos categorías:
+
+### Web y experiencias digitales
+
+Sitios, landings y tiendas online; combina trabajos publicados y proyectos
+conceptuales:
 
 - **Teamwork Logística** — landing publicada en twlogistica.com.ar.
 - **Solaria · Bienes Raíces** — landing conceptual de inmobiliaria.
 - **AURELE · Alta relojería** — landing conceptual de marca ficticia.
+- **Olavarría · Estudio Jurídico** — landing conceptual para estudio jurídico,
+  publicada como demo dentro del sitio.
 - **Fernwild** — e-commerce de mascotas publicado como demo.
+
+### Software y aplicaciones
+
+Aplicaciones de desarrollo propio y de código abierto:
+
 - **PC Monitor** — aplicación propia: teléfonos reutilizados como paneles de
   monitoreo de la PC (uso de disco, temperaturas y métricas del sistema).
   Repositorio: [Galmom/PC-Monitor](https://github.com/Galmom/PC-Monitor) ·
@@ -41,10 +53,9 @@ La galería combina trabajos reales y proyectos conceptuales:
   [Galmom/Evas-Time-VU](https://github.com/Galmom/Evas-Time-VU) ·
   [Releases](https://github.com/Galmom/Evas-Time-VU/releases)
 
-Las aplicaciones son software de escritorio propio, no páginas web: se muestran
-en la galería con etiqueta «Desarrollo propio». El código fuente y las licencias
-están en los repositorios indicados; los instaladores se distribuyen por sus
-Releases (el historial de git no incluye binarios).
+El código fuente y las licencias de las aplicaciones están en los repositorios
+indicados; los instaladores se distribuyen por sus Releases (el historial de
+git no incluye binarios).
 
 ## Tecnología
 
