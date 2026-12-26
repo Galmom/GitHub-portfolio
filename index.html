@@ -61,7 +61,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=12">
+  <link rel="stylesheet" href="css/styles.css?v=13">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body id="irArriba">
@@ -87,7 +87,14 @@
   <main>
     <!-- HERO -->
     <section class="hero" id="inicio">
-      <span class="hero-disc" aria-hidden="true"></span>
+      <span class="hero-disc" aria-hidden="true">
+        <svg class="disc-clock" viewBox="0 0 200 200" focusable="false">
+          <defs>
+            <path id="discCircle" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/>
+          </defs>
+          <text id="discClockText"><textPath id="discClockPath" href="#discCircle"></textPath></text>
+        </svg>
+      </span>
       <div class="container">
         <p class="hero-meta anim-load" style="--d:.05s">
           <span>Sitios web</span>

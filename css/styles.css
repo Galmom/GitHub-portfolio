@@ -105,6 +105,16 @@ img { max-width: 100%; display: block; }
   animation: disc-in .9s cubic-bezier(.2, .7, .2, 1) .45s backwards;
 }
 @keyframes disc-in { from { transform: scale(0); } to { transform: scale(1); } }
+/* Reloj circular dentro del disco: gira en sentido agujas del reloj */
+.disc-clock {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  animation: disc-spin 24s linear infinite;
+}
+@keyframes disc-spin { to { transform: rotate(360deg); } }
+.disc-clock text {
+  font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+  fill: var(--paper); letter-spacing: .14em;
+}
 .hero .container { position: relative; z-index: 1; }
 .hero-meta {
   display: flex; align-items: center; gap: .9rem; flex-wrap: wrap;
