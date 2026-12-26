@@ -72,7 +72,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
   if (!path) return;
   const textEl = path.parentElement; // el <text> que envuelve al textPath
   const CIRC = 2 * Math.PI * 76; // radio del textPath en unidades del viewBox
-  const SIZE = 52; // tamaño base en px (debe coincidir con .disc-clock text)
+  const SIZE = 42; // tamaño base en px (debe coincidir con .disc-clock text)
   let last = "";
   function update() {
     const now = new Date();
