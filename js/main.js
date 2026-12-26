@@ -66,36 +66,6 @@ const reveals = document.querySelectorAll(".reveal");
 // Año dinámico del footer
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Reloj circular del disco del hero (fecha y hora, gira en sentido horario)
-(function () {
-  const path = document.getElementById("discClockPath");
-  if (!path) return;
-  const textEl = path.parentElement; // el <text> que envuelve al textPath
-  const CIRC = 2 * Math.PI * 76; // radio del textPath en unidades del viewBox
-  const SIZE = 52; // tamaño base en px (debe coincidir con .disc-clock text)
-  let last = "";
-  function update() {
-    const now = new Date();
-    const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
-    const dia = cap(now.toLocaleDateString("es-AR", { weekday: "long" })) + ", " +
-      now.toLocaleDateString("es-AR", { day: "2-digit" }) + " de " +
-      cap(now.toLocaleDateString("es-AR", { month: "long" })) +
-      " de " + now.getFullYear();
-    const h24 = now.getHours();
-    const h12 = (h24 % 12) || 12;
-    const mm = String(now.getMinutes()).padStart(2, "0");
-    const hora = h12 + ":" + mm + " " + (h24 >= 12 ? "PM" : "AM") + ".";
-    const base = dia + " - " + hora + " - ";
-    if (base === last) return;
-    last = base;
-    // Una sola copia, sin auto-achicado: la fuente queda al tamaño pedido
-    // y lo que excede la circunferencia se corta al final del path.
-    path.textContent = base;
-  }
-  update();
-  setInterval(update, 1000);
-})();
-
 // Ticker infinito: duplicar el contenido hasta cubrir el viewport
 // (con una sola copia angosta quedaba espacio en blanco al llegar el final)
 (function () {
