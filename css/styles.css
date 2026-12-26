@@ -112,7 +112,7 @@ img { max-width: 100%; display: block; }
 }
 @keyframes disc-spin { to { transform: rotate(360deg); } }
 .disc-clock text {
-  font-family: var(--font-body); font-size: 26px; font-weight: 700;
+  font-family: var(--font-body); font-size: 52px; font-weight: 700;
   fill: #000; letter-spacing: .02em;
 }
 .hero .container { position: relative; z-index: 1; }

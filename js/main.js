@@ -72,7 +72,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
   if (!path) return;
   const textEl = path.parentElement; // el <text> que envuelve al textPath
   const CIRC = 2 * Math.PI * 76; // radio del textPath en unidades del viewBox
-  const SIZE = 26; // tamaño base en px (debe coincidir con .disc-clock text)
+  const SIZE = 52; // tamaño base en px (debe coincidir con .disc-clock text)
   let last = "";
   function update() {
     const now = new Date();
@@ -88,17 +88,9 @@ document.getElementById("year").textContent = new Date().getFullYear();
     const base = dia + " - " + hora + " - ";
     if (base === last) return;
     last = base;
-    // Una sola copia: si no entra en la circunferencia, se achica la fuente
-    // proporcionalmente para que cierre exacto y sin solaparse en la costura.
+    // Una sola copia, sin auto-achicado: la fuente queda al tamaño pedido
+    // y lo que excede la circunferencia se corta al final del path.
     path.textContent = base;
-    let size = SIZE;
-    if (typeof path.getComputedTextLength === "function") {
-      const len = path.getComputedTextLength();
-      if (len > CIRC) {
-        size = SIZE * CIRC / len;
-        textEl.style.fontSize = size.toFixed(1) + "px";
-      }
-    }
   }
   update();
   setInterval(update, 1000);
