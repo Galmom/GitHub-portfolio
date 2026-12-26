@@ -70,7 +70,9 @@ document.getElementById("year").textContent = new Date().getFullYear();
 (function () {
   const path = document.getElementById("discClockPath");
   if (!path) return;
+  const textEl = path.parentElement; // el <text> que envuelve al textPath
   const CIRC = 2 * Math.PI * 76; // radio del textPath en unidades del viewBox
+  const SIZE = 26; // tamaño base en px (debe coincidir con .disc-clock text)
   let last = "";
   function update() {
     const now = new Date();
@@ -78,18 +80,25 @@ document.getElementById("year").textContent = new Date().getFullYear();
     const dia = cap(now.toLocaleDateString("es-AR", { weekday: "long" })) + ", " +
       now.toLocaleDateString("es-AR", { day: "2-digit" }) + " de " +
       cap(now.toLocaleDateString("es-AR", { month: "long" })) +
-      " del " + now.getFullYear();
-    const hora = now.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
+      " de " + now.getFullYear();
+    const h24 = now.getHours();
+    const h12 = (h24 % 12) || 12;
+    const mm = String(now.getMinutes()).padStart(2, "0");
+    const hora = h12 + ":" + mm + " " + (h24 >= 12 ? "PM" : "AM") + ".";
     const base = dia + " - " + hora + " - ";
     if (base === last) return;
     last = base;
+    // Una sola copia: si no entra en la circunferencia, se achica la fuente
+    // proporcionalmente para que cierre exacto y sin solaparse en la costura.
     path.textContent = base;
-    let reps = 2;
+    let size = SIZE;
     if (typeof path.getComputedTextLength === "function") {
       const len = path.getComputedTextLength();
-      if (len > 0) reps = Math.min(12, Math.max(1, Math.ceil(CIRC / len)));
+      if (len > CIRC) {
+        size = SIZE * CIRC / len;
+        textEl.style.fontSize = size.toFixed(1) + "px";
+      }
     }
-    path.textContent = base.repeat(reps);
   }
   update();
   setInterval(update, 1000);
