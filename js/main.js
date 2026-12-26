@@ -74,11 +74,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
   let last = "";
   function update() {
     const now = new Date();
-    const dia = now.toLocaleDateString("es-AR", {
-      weekday: "short", day: "2-digit", month: "short", year: "numeric"
-    }).toUpperCase().replace(/\./g, "");
+    const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+    const dia = cap(now.toLocaleDateString("es-AR", { weekday: "long" })) + ", " +
+      now.toLocaleDateString("es-AR", { day: "2-digit" }) + " de " +
+      cap(now.toLocaleDateString("es-AR", { month: "long" })) +
+      " del " + now.getFullYear();
     const hora = now.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" });
-    const base = dia + " · " + hora + " · ";
+    const base = dia + " - " + hora + " - ";
     if (base === last) return;
     last = base;
     path.textContent = base;
